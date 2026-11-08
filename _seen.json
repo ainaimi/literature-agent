@@ -2415,6 +2415,281 @@
       "title": "Endometrial compaction and ongoing pregnancy in modified natural cycle frozen euploid embryo transfer: a prospective multicentre cohort study with standardized transvaginal ultrasound assessment.",
       "url": "https://www.semanticscholar.org/paper/0eadb0fb129516fe5e50e14bd4d8b708a1f300df",
       "first_listed": "2026-11-01"
+    },
+    "doublyrobustcausalinferenceformultivaluedtreatmentregimeswithrecurrentneuralnetworks": {
+      "title": "Doubly-robust causal inference for multi-valued treatment regimes with recurrent neural networks",
+      "url": "https://arxiv.org/abs/2611.08077v1",
+      "first_listed": "2026-11-08"
+    },
+    "documentedsarscov2infectionandriskofneurodegenerativediseasediagnosisatargettrialemulationacrossthreerealworldcohorts": {
+      "title": "Documented SARS-CoV-2 infection and risk of neurodegenerative disease diagnosis: a target trial emulation across three real-world cohorts",
+      "url": "https://www.semanticscholar.org/paper/b8926087d56b7b17c9c6df490aa7d0294b8d47c3",
+      "first_listed": "2026-11-08"
+    },
+    "arecipeforpopulationbaseddoublyrobustestimationviaweightingregressioncalibrationandstandardization": {
+      "title": "A recipe for population-based doubly robust estimation via weighting, regression, calibration, and standardization.",
+      "url": "https://www.semanticscholar.org/paper/2b676f53cd10c80f8cd5fcce5cabe766d6461914",
+      "first_listed": "2026-11-08"
+    },
+    "machinelearningforlivebirthpredictionafterivficsifromstructuredclinicaldataasystematicreviewmetaanalysisandcriticalappraisal": {
+      "title": "Machine Learning for Live-Birth Prediction After IVF/ICSI From Structured Clinical Data: A Systematic Review, Meta-Analysis, and Critical Appraisal",
+      "url": "https://www.semanticscholar.org/paper/985d6b05bebac49a614d664d7190dff880274950",
+      "first_listed": "2026-11-08"
+    },
+    "metabolicsyndromeandliverfibrosisinnondiabeticmasldacrosssectionaldoublemachinelearningstudy": {
+      "title": "Metabolic syndrome and liver fibrosis in nondiabetic MASLD: A cross-sectional double machine learning study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994828/",
+      "first_listed": "2026-11-08"
+    },
+    "resourceallocationunderuncertaintyandequityconstraintsinparkinsonsdiseasecareaneconometricallygroundedmachinelearningframework": {
+      "title": "Resource allocation under uncertainty and equity constraints in Parkinson's disease care: An econometrically grounded machine learning framework.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42976191/",
+      "first_listed": "2026-11-08"
+    },
+    "differentiatedeffectofhypothermiaversusnormothermiaaftercardiacarrestbyneurologicalstatusandclinicalcorrelatesofischemicburden": {
+      "title": "Differentiated effect of hypothermia versus normothermia after cardiac arrest by neurological status and clinical correlates of ischemic burden.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42972430/",
+      "first_listed": "2026-11-08"
+    },
+    "roadmapforsystematicidentificationandanalysisofmultiplebiasesincausalinference": {
+      "title": "Roadmap for systematic identification and analysis of multiple biases in causal inference.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42463233/",
+      "first_listed": "2026-11-08"
+    },
+    "miscarriageriskpredictionforwomenwithpolycysticovarysyndromewhoachieveclinicalpregnancyafterfreshembryotransfermulticenterdevelopmentgeographicexternalvalidationandprospectivetemporalvalidationstudy": {
+      "title": "Miscarriage Risk Prediction for Women With Polycystic Ovary Syndrome Who Achieve Clinical Pregnancy After Fresh Embryo Transfer: Multicenter Development, Geographic External Validation, and Prospective Temporal Validation Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987309/",
+      "first_listed": "2026-11-08"
+    },
+    "identificationandboundingofjointexpectationoverpotentialoutcomes": {
+      "title": "Identification and Bounding of Joint Expectation over Potential Outcomes",
+      "url": "https://www.semanticscholar.org/paper/72fcff6e3125c810d7346484c66edd50e92a38bc",
+      "first_listed": "2026-11-08"
+    },
+    "lookingforwardtoconstructingbettercausalcomparisons": {
+      "title": "Looking Forward to Constructing Better Causal Comparisons",
+      "url": "https://www.semanticscholar.org/paper/61a0fac8a2dc2034a5894c1854b06035cdf3e2e3",
+      "first_listed": "2026-11-08"
+    },
+    "reprobridgebuildingreproducibilityintomlresearchartifacts": {
+      "title": "ReproBridge: Building Reproducibility into ML Research Artifacts",
+      "url": "https://www.semanticscholar.org/paper/686890ab2a2ab20041be7b9cd85be2558d6f4518",
+      "first_listed": "2026-11-08"
+    },
+    "reproducibilitydebtinsightsfrompractitioners": {
+      "title": "Reproducibility debt: insights from practitioners",
+      "url": "https://www.semanticscholar.org/paper/168c96df4760c2c52df570187336448a6ef76d6d",
+      "first_listed": "2026-11-08"
+    },
+    "regularphysicalactivityisassociatedwithslightlylowersubsequentdepressivesymptomsinchineseadultsaged1864yearsalongitudinaldoublemachinelearningandcausalforeststudy": {
+      "title": "Regular physical activity is associated with slightly lower subsequent depressive symptoms in Chinese adults aged 18–64 years: a longitudinal double machine learning and causal forest study",
+      "url": "https://www.semanticscholar.org/paper/41af8604242ad2457ed6588b5f04ab4f4a7f479d",
+      "first_listed": "2026-11-08"
+    },
+    "biasandvarianceinflationinhierarchicalmultitreatmentdmldiagnosisandcorrection": {
+      "title": "Bias and Variance Inflation in Hierarchical Multi-Treatment DML: Diagnosis and Correction",
+      "url": "https://www.semanticscholar.org/paper/8b2445f90e49967e1052dd969f5c6017a5f1834b",
+      "first_listed": "2026-11-08"
+    },
+    "whenlistwisedeletionworkscausaldiagramsandcompletecaseregression": {
+      "title": "When Listwise Deletion Works: Causal Diagrams and Complete-Case Regression",
+      "url": "https://www.semanticscholar.org/paper/722fb4170c3255f40cbcc9595026090590985fc6",
+      "first_listed": "2026-11-08"
+    },
+    "agemodifiestheassociationbetweenendometrialthicknessandlivebirthafterfrozenembryotransferaretrospectivecohortstudy": {
+      "title": "Age modifies the association between endometrial thickness and live birth after frozen embryo transfer: A retrospective cohort study",
+      "url": "https://www.semanticscholar.org/paper/7742856d094c3aba0f483f27fa87c72f37b90c2d",
+      "first_listed": "2026-11-08"
+    },
+    "confidenceregionsformultipleoutcomeseffectmodifiersandothermultiplecomparisons": {
+      "title": "Confidence regions for multiple outcomes, effect modifiers, and other multiple comparisons.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42470090/",
+      "first_listed": "2026-11-08"
+    },
+    "gestationaldiabetesmellitusandbirthweightabidirectionalmendelianrandomizationandcohortstudyinchina": {
+      "title": "Gestational Diabetes Mellitus and Birth Weight: A Bidirectional Mendelian Randomization and Cohort Study in China.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42999555/",
+      "first_listed": "2026-11-08"
+    },
+    "targettrialemulationconsiderationsforphysicaltherapyresearch": {
+      "title": "Target Trial Emulation: Considerations for Physical Therapy Research.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42998034/",
+      "first_listed": "2026-11-08"
+    },
+    "heterogeneoustreatmenteffectestimationwithinstrumentalvariablemethods": {
+      "title": "Heterogeneous treatment effect estimation with instrumental variable methods.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42992410/",
+      "first_listed": "2026-11-08"
+    },
+    "oocytematurationandfertilizationrelatedoutcomesfollowingaprofertilitydietcombinedwithomega3supplementationinwomenundergoingassistedreproductivetechnologyasecondaryanalysisofarandomizedcontrolledtrial": {
+      "title": "Oocyte Maturation and Fertilization-Related Outcomes Following a Pro-Fertility Diet Combined with Omega-3 Supplementation in Women Undergoing Assisted Reproductive Technology: A Secondary Analysis of a Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42999833/",
+      "first_listed": "2026-11-08"
+    },
+    "realworldevidencefordecisionsindiabetes": {
+      "title": "Real-world evidence for decisions in diabetes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42986405/",
+      "first_listed": "2026-11-08"
+    },
+    "earlyremdesivirforpatientswhoareimmunocompromisedandhospitalizedwithcovid19": {
+      "title": "Early Remdesivir for Patients Who Are Immunocompromised and Hospitalized With COVID-19.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42985210/",
+      "first_listed": "2026-11-08"
+    },
+    "statinuseanddepressioninolderadultsatargettrialemulationwithimplicationforpreventionandlongtermmanagement": {
+      "title": "Statin use and depression in older adults: a target trial emulation with implication for prevention and long-term management.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42982348/",
+      "first_listed": "2026-11-08"
+    },
+    "howcyberbullyingvictimizationrelatestosuicideriskevidenceoffeaturebasedheterogeneityfromdoublemachinelearning": {
+      "title": "How cyberbullying victimization relates to suicide risk: Evidence of feature-based heterogeneity from double machine learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42974850/",
+      "first_listed": "2026-11-08"
+    },
+    "individualizedtreatmenteffectsofhighflownasaloxygeninimmunocompromisedpatients": {
+      "title": "Individualized treatment effects of high flow nasal oxygen in immunocompromised patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970133/",
+      "first_listed": "2026-11-08"
+    },
+    "efficacyandsafetyofstentassistedcoilingversuscoilingaloneforrupturedmultilobedaneurysmsamulticenterstudy": {
+      "title": "Efficacy and Safety of Stent-Assisted Coiling Versus Coiling Alone for Ruptured Multilobed Aneurysms: A Multicenter Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42974369/",
+      "first_listed": "2026-11-08"
+    },
+    "arerepeatedmeasurementsneighbourhoodsandintersectionalstrataexchangeableonsimplemeansversusrandomeffectsinthestudyofhealthinequalities": {
+      "title": "Are repeated measurements, neighbourhoods and intersectional strata exchangeable? On simple means versus random effects in the study of health inequalities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42998593/",
+      "first_listed": "2026-11-08"
+    },
+    "heterogeneouscompetingcausesofdeathandtransportabilityofthepreventequations": {
+      "title": "Heterogeneous competing causes of death and transportability of the PREVENT equations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42997022/",
+      "first_listed": "2026-11-08"
+    },
+    "lumpingvssplittingnutrientsfoodsanddietpatternsinnutritionresearchsciencedialoguemappingoforiginsusesandknowledgegaps": {
+      "title": "Lumping vs. Splitting Nutrients, Foods and Diet Patterns in Nutrition Research: Science Dialogue Mapping of Origins, Uses and Knowledge Gaps.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994694/",
+      "first_listed": "2026-11-08"
+    },
+    "examininginequalitiescautionsandconsiderationswhenshiftingintersectionalmaihdafromadescriptivetoacausalinferenceframework": {
+      "title": "Examining inequalities: cautions and considerations when shifting intersectional MAIHDA from a descriptive to a causal inference framework.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42982381/",
+      "first_listed": "2026-11-08"
+    },
+    "prenatalexposuretoperandpolyfluoroalkylsubstancesmetabolicsignaturesandintellectualdevelopmentinpreschoolersabirthcohortstudy": {
+      "title": "Prenatal Exposure to Per- and Polyfluoroalkyl Substances, Metabolic Signatures, and Intellectual Development in Preschoolers: A Birth Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42997416/",
+      "first_listed": "2026-11-08"
+    },
+    "periconceptualprogesteroneuseandhypertensivedisordersofpregnancyapopulationbasedcohortstudy": {
+      "title": "Periconceptual Progesterone Use and Hypertensive Disorders of Pregnancy: A Population-Based Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987862/",
+      "first_listed": "2026-11-08"
+    },
+    "mixtureofplasticizerchemicalsandchildintelligenceaweightofevidenceandmetaanalysisinformedbayesianapproachinacohortwithimprovedexposureassessment": {
+      "title": "Mixture of Plasticizer Chemicals and Child Intelligence: A Weight-of-Evidence and Meta-Analysis-Informed Bayesian Approach in a Cohort with Improved Exposure Assessment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42997412/",
+      "first_listed": "2026-11-08"
+    },
+    "fromfolatetotheepigeneticclockonecarbonmetabolisminoocytequalityandovarianageing": {
+      "title": "From folate to the epigenetic clock: one-carbon metabolism in oocyte quality and ovarian ageing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42992622/",
+      "first_listed": "2026-11-08"
+    },
+    "associationofantimllerianhormoneandantralfolliclecountdiscordancewithembryologicalandpregnancyoutcomesinthefirstivficsicycle": {
+      "title": "Association of anti-Müllerian hormone and antral follicle count discordance with embryological and pregnancy outcomes in the first IVF/ICSI cycle.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42980957/",
+      "first_listed": "2026-11-08"
+    },
+    "prenatalorganophosphateexposureandautismrelatedtraitsinchildren": {
+      "title": "Prenatal Organophosphate Exposure and Autism-Related Traits in Children.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42636007/",
+      "first_listed": "2026-11-08"
+    },
+    "riskmatchedcasecontrolsamplingandsemiparametricweightcalibrationforefficientbiomarkerassessmentwithbinaryoutcomes": {
+      "title": "Risk-matched case-control sampling and semiparametric weight calibration for efficient biomarker assessment with binary outcomes",
+      "url": "https://arxiv.org/abs/2611.08238v1",
+      "first_listed": "2026-11-08"
+    },
+    "causalinferencefromselfcontrolledcaseseries": {
+      "title": "Causal Inference from Self-controlled Case Series",
+      "url": "https://www.semanticscholar.org/paper/e34553509785f64915b7da8095aff629aea140ef",
+      "first_listed": "2026-11-08"
+    },
+    "polygenicsusceptibilitymodifiestheassociationbetweenlongtermphysicalactivitypatternsandmajoradversecardiovasculareventsinsightsfromatargettrialemulationstudy": {
+      "title": "Polygenic susceptibility modifies the association between long-term physical activity patterns and major adverse cardiovascular events: Insights from a target trial emulation study.",
+      "url": "https://www.semanticscholar.org/paper/98badfdef0b0a14bfa3c4039ae271ec470866bb8",
+      "first_listed": "2026-11-08"
+    },
+    "aorticvalvereplacementinpatients5065yearsatargettrialemulation": {
+      "title": "Aortic Valve Replacement in Patients 50-65 Years: A Target Trial Emulation.",
+      "url": "https://www.semanticscholar.org/paper/3351ff25c9b622df04846ede048b85b796ac4ad9",
+      "first_listed": "2026-11-08"
+    },
+    "targettrialemulationofmetforminfordementiapreventioninallofusrobustnesstocohortandconfounderdefinitions": {
+      "title": "Target Trial Emulation of Metformin for Dementia Prevention in All of Us: Robustness to Cohort and Confounder Definitions",
+      "url": "https://www.semanticscholar.org/paper/b5ac472388a27e122e41e2be0422521995ba0c78",
+      "first_listed": "2026-11-08"
+    },
+    "decompressionwithorwithoutfusionacrosssubgroupswithdegenerativelumbarspondylolisthesisatargettrialemulation": {
+      "title": "Decompression With or Without Fusion Across Subgroups With Degenerative Lumbar Spondylolisthesis : A Target Trial Emulation.",
+      "url": "https://www.semanticscholar.org/paper/a4bbe7fe552070713f411f8045c2269a097d73cd",
+      "first_listed": "2026-11-08"
+    },
+    "causalmediationanalysiswithhighdimensionalsurrogatesidentificationestimationandinferenceunderlatentfactormodels": {
+      "title": "Causal Mediation Analysis with High-Dimensional Surrogates: Identification, Estimation and Inference under Latent Factor Models",
+      "url": "https://www.semanticscholar.org/paper/08ffaebc80bba13c4613550d649ca0a2d5381dff",
+      "first_listed": "2026-11-08"
+    },
+    "doublemachinelearningforpaneldataidentificationspecificationandabankregulationeffect": {
+      "title": "Double Machine Learning for Panel Data: Identification, Specification, and a Bank Regulation Effect",
+      "url": "https://www.semanticscholar.org/paper/af5bd37458538dbbae680d485948662226392370",
+      "first_listed": "2026-11-08"
+    },
+    "causalmachinelearningrevealsheterogeneouseffectsoflossversusgainframingonretirementsavings": {
+      "title": "Causal machine learning reveals heterogeneous effects of loss versus gain framing on retirement savings",
+      "url": "https://www.semanticscholar.org/paper/1d9ef9578d57c2b4d9c3ac24f1f90c3badae920e",
+      "first_listed": "2026-11-08"
+    },
+    "doublescaffoldofretirementonsubsequenthealthrevisitingspatiotemporalityandfinancethroughthefeaturewideeffectheterogeneity": {
+      "title": "Double Scaffold of Retirement on Subsequent Health: Revisiting Spatio-Temporality and Finance Through the Feature-Wide Effect Heterogeneity.",
+      "url": "https://www.semanticscholar.org/paper/6225ddea456c2ebe6ca7cf10bd6ce201199be73b",
+      "first_listed": "2026-11-08"
+    },
+    "measurementerrorandnonlinearconfoundingstructuralequationmodelingversusdoublemachinelearning": {
+      "title": "Measurement Error and Nonlinear Confounding: Structural Equation Modeling Versus Double Machine Learning",
+      "url": "https://www.semanticscholar.org/paper/6ea11e0fc60749eef1ae34975654cd428ef4b095",
+      "first_listed": "2026-11-08"
+    },
+    "exposuretoenvironmentalphenolsandgrowthindicatorsinadolescentsepidemiologicalanalysisandmechanisticexploration": {
+      "title": "Exposure to environmental phenols and growth indicators in adolescents: Epidemiological analysis and mechanistic exploration.",
+      "url": "https://www.semanticscholar.org/paper/3183a345b380905d5d5051732d2226a01432a7b9",
+      "first_listed": "2026-11-08"
+    },
+    "gestationalexposuretoorganophosphateestersandbonehealthatage18yearsthehealthoutcomesandmeasuresoftheenvironmenthomestudy": {
+      "title": "Gestational Exposure\nto Organophosphate Esters and\nBone Health at Age 18 Years: The Health Outcomes and Measures of the\nEnvironment (HOME) Study",
+      "url": "https://www.semanticscholar.org/paper/d754e9fadb5c2eb71aef4648c03fd94f63e3f49b",
+      "first_listed": "2026-11-08"
+    },
+    "fixedversusflexiblegnrhantagonistinitiationinwomenwithsuboptimalovarianresponseundergoingivficsiaretrospectivecohortstudy": {
+      "title": "Fixed Versus Flexible GnRH Antagonist Initiation in Women with Suboptimal Ovarian Response Undergoing IVF/ICSI: A Retrospective Cohort Study",
+      "url": "https://www.semanticscholar.org/paper/0117e1b34c5e6439525251eb1902533ce70cb3c0",
+      "first_listed": "2026-11-08"
+    },
+    "artificialintelligenceininfertilitymanagementanarrativereviewofcurrentevidence": {
+      "title": "Artificial Intelligence in Infertility Management: A Narrative Review of Current Evidence",
+      "url": "https://www.semanticscholar.org/paper/68a0efdb3d871b0790ef4ff6da2321e1aa969c00",
+      "first_listed": "2026-11-08"
+    },
+    "gestationalweightgaintrajectoriesandoutcomeinformedreferencerangesamongwomenwithgestationaldiabetesabmistratifiedcohortstudy": {
+      "title": "Gestational weight gain trajectories and outcome-informed reference ranges among women with gestational diabetes: a BMI-stratified cohort study",
+      "url": "https://www.semanticscholar.org/paper/e393a7144a7b4bdd358bc38bf295e5ba1b6694a1",
+      "first_listed": "2026-11-08"
+    },
+    "mthfrc677tandonecarbonmetabolisminadversematernalfetaloutcomeslinkstohypertensionandrenalendothelialburden": {
+      "title": "MTHFR C677T and one-carbon metabolism in adverse maternal–fetal outcomes: links to hypertension and renal/endothelial burden",
+      "url": "https://www.semanticscholar.org/paper/338c31d020445e21a429eb502a9a6321a9778e1d",
+      "first_listed": "2026-11-08"
     }
   }
 }
