@@ -2690,6 +2690,256 @@
       "title": "MTHFR C677T and one-carbon metabolism in adverse maternal–fetal outcomes: links to hypertension and renal/endothelial burden",
       "url": "https://www.semanticscholar.org/paper/338c31d020445e21a429eb502a9a6321a9778e1d",
       "first_listed": "2026-11-08"
+    },
+    "causalmachinelearningfortreatmenteffectheterogeneityinterpretationbenchmarkingvalidation": {
+      "title": "Causal Machine Learning for Treatment Effect Heterogeneity: Interpretation, Benchmarking, Validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43023824/",
+      "first_listed": "2026-11-15"
+    },
+    "causalmediationanalysisforatimetoeventendpointinthepresenceofcompetingevents": {
+      "title": "Causal mediation analysis for a time-to-event endpoint in the presence of competing events",
+      "url": "https://www.semanticscholar.org/paper/42b45ead55042930eef6f4820abb368f8bbc4c60",
+      "first_listed": "2026-11-15"
+    },
+    "improvingefficiencyandpowerinsmallrarediseasetrialsthroughprespecifieddataadaptivecovariateadjustment": {
+      "title": "Improving Efficiency and Power in Small Rare-Disease Trials Through Prespecified, Data-Adaptive Covariate Adjustment",
+      "url": "https://www.semanticscholar.org/paper/1c812b5b465fed24629d47d2f7a6be8fe9b8fc59",
+      "first_listed": "2026-11-15"
+    },
+    "doespredictiveperformancetranslatetocausalperformanceevaluatingtabularfoundationmodelsasnuisancelearnersforcausaleffectestimation": {
+      "title": "Does Predictive Performance Translate to Causal Performance? Evaluating tabular foundation models as nuisance learners for causal effect estimation",
+      "url": "https://www.semanticscholar.org/paper/6fee34d2e12dcb87033b48b06c9fca2ec4435265",
+      "first_listed": "2026-11-15"
+    },
+    "doeshealthtechnologyassessmentandregulatoryrealworldevidenceguidancesupportadvancedcausalanalyticsapolicyreview": {
+      "title": "Does Health Technology Assessment and Regulatory Real-World Evidence Guidance Support Advanced Causal Analytics? A Policy Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025635/",
+      "first_listed": "2026-11-15"
+    },
+    "lhcgrdisruptionanddownregulationbybisphenolphimpairsovarianfunctionandestablishesaprioritizationframeworkforendocrinedisruptors": {
+      "title": "LHCGR disruption and downregulation by bisphenol PH impairs ovarian function and establishes a prioritization framework for endocrine disruptors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008970/",
+      "first_listed": "2026-11-15"
+    },
+    "medipfnamortizedincontextnuisancelearningandinferenceforcausalmediationanalysis": {
+      "title": "MediPFN: Amortized In-Context Nuisance Learning and Inference for Causal Mediation Analysis",
+      "url": "https://www.semanticscholar.org/paper/2c50aa65f2a833dc310b464eb61e07fde7104d8b",
+      "first_listed": "2026-11-15"
+    },
+    "couplingawarecounterfactualreasoningforcausalartificialintelligenceidentificationlearnabilitylimitsandsharpboundswithfinitesampleinference": {
+      "title": "Coupling-Aware Counterfactual Reasoning for Causal Artificial Intelligence: Identification, Learnability Limits, and Sharp Bounds with Finite-Sample Inference",
+      "url": "https://www.semanticscholar.org/paper/eb08192d755fc909cd5e382951db3a4bef4bfa69",
+      "first_listed": "2026-11-15"
+    },
+    "datainformedadaptationoffoundationmodelsforcausaleffectestimation": {
+      "title": "Data-informed Adaptation of Foundation Models for Causal Effect Estimation",
+      "url": "https://www.semanticscholar.org/paper/4c04e380a9c59ec04ac7240dae4b05013bd5c758",
+      "first_listed": "2026-11-15"
+    },
+    "causalinvarianceandidentifiabilityforinterventionsinmultistatemodels": {
+      "title": "Causal invariance and identifiability for interventions in multi-state models",
+      "url": "https://www.semanticscholar.org/paper/53aa3c811cee10d38668d9dcf60c7a5d0f32e2da",
+      "first_listed": "2026-11-15"
+    },
+    "semiparametriccausalmediationanalysisinclusterrandomizedtrialswithposttreatmentconfounding": {
+      "title": "Semiparametric causal mediation analysis in cluster-randomized trials with post-treatment confounding",
+      "url": "https://www.semanticscholar.org/paper/17384a3654d64f4657b50aa19d142fb5149e3786",
+      "first_listed": "2026-11-15"
+    },
+    "aminoacidbasedformulaandclostridioidesdifficileassociateddiseaseininfantsconcernsregardingcausalinterpretation": {
+      "title": "Amino acid-based formula and Clostridioides difficile-associated disease in infants: concerns regarding causal interpretation.",
+      "url": "https://www.semanticscholar.org/paper/6572f4ab13de6dd3c11fc0a8fde67e18a6b8c510",
+      "first_listed": "2026-11-15"
+    },
+    "effectsofsustainedmoderatetovigorousphysicalactivityonlatelifecognitivefunctionatargettrialemulationstudy": {
+      "title": "Effects of sustained moderate to vigorous physical activity on late-life cognitive function: A target trial emulation study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025039/",
+      "first_listed": "2026-11-15"
+    },
+    "glucagonlikepeptide1receptoragonistsandlungcancerriskinpatientswithtype2diabetesandpulmonarynodules": {
+      "title": "Glucagon-like peptide-1 receptor agonists and lung cancer risk in patients with type 2 diabetes and pulmonary nodules.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43024059/",
+      "first_listed": "2026-11-15"
+    },
+    "relationshipbetweenapolipoproteinalevelsandchronickidneydiseasestage45inchinesetype2diabetesparticipants": {
+      "title": "Relationship between apolipoprotein A levels and chronic kidney disease stage 4-5 in Chinese type 2 diabetes participants.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42455413/",
+      "first_listed": "2026-11-15"
+    },
+    "cityspecificclimateextremesandmultimorbidityinequitiesamongmiddleagedandolderadultsin157chinesecities": {
+      "title": "City-Specific Climate Extremes and Multimorbidity Inequities Among Middle-Aged and Older Adults in 157 Chinese Cities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025552/",
+      "first_listed": "2026-11-15"
+    },
+    "deeplearningbasedidentificationandcountingofearlystagefolliclesinratovaries": {
+      "title": "Deep learning-based identification and counting of early-stage follicles in rat ovaries.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43010720/",
+      "first_listed": "2026-11-15"
+    },
+    "prenatalopioidexposureandautoimmunerelateddiseasesinchildrenacohortstudyinsouthkoreaandjapan": {
+      "title": "Prenatal Opioid Exposure and Autoimmune-Related Diseases in Children: A Cohort Study in South Korea and Japan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025462/",
+      "first_listed": "2026-11-15"
+    },
+    "thepersistentmultidomainhealtheffectsoftheearlylifeexposome": {
+      "title": "The persistent multidomain health effects of the early-life exposome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43024696/",
+      "first_listed": "2026-11-15"
+    },
+    "prenatalperandpolyfluoroalkylsubstancesexposureandhypertensivedisordersofpregnancyfetalsexspecificassociations": {
+      "title": "Prenatal per- and polyfluoroalkyl substances exposure and hypertensive disorders of pregnancy: fetal sex-specific associations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008918/",
+      "first_listed": "2026-11-15"
+    },
+    "associationsofperandpolyfluoroalkylsubstancespfaswithmusclemassandfunctioninwomeninmidlife": {
+      "title": "Associations of per- and polyfluoroalkyl substances (PFAS) with muscle mass and function in women in midlife.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43006098/",
+      "first_listed": "2026-11-15"
+    },
+    "extracellularvesiclesinpregnancyfrommaternalfetalcommunicationtoenvironmentalperturbation": {
+      "title": "Extracellular Vesicles in Pregnancy: From Maternal-Fetal Communication to Environmental Perturbation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43028266/",
+      "first_listed": "2026-11-15"
+    },
+    "extracellularvesiclesattheintersectionofenvironmentalexposureandpretermbirtharesearchagendaforanemergingfield": {
+      "title": "Extracellular Vesicles at the Intersection of Environmental Exposure and Preterm Birth: A Research Agenda for an Emerging Field.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43007528/",
+      "first_listed": "2026-11-15"
+    },
+    "ovarianreserveandmiscarriageriskoutsideassistedreproductionalargecohortstudy": {
+      "title": "Ovarian reserve and miscarriage risk outside assisted reproduction: a large cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913287/",
+      "first_listed": "2026-11-15"
+    },
+    "theassociationbetweenantiretroviraltherapyregimenandcontraceptivefailureamongmalawianwomenlivingwithhivusinginjectableprogestinbasedhormonalcontraception": {
+      "title": "The association between antiretroviral therapy regimen and contraceptive failure among Malawian women living with HIV using injectable, progestin-based hormonal contraception.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43020170/",
+      "first_listed": "2026-11-15"
+    },
+    "viewsandreviewsdiffuseadenomyosispriortofrozenembryotransferclinicalrelevancediagnosisandtreatment": {
+      "title": "VIEWS AND REVIEWS DIFFUSE ADENOMYOSIS PRIOR TO FROZEN EMBRYO TRANSFER: CLINICAL RELEVANCE, DIAGNOSIS AND TREATMENT.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025832/",
+      "first_listed": "2026-11-15"
+    },
+    "invitrofertilizationversusintrauterineinseminationforcumulativelivebirthandcosteffectivenessinolderlowprognosiswomenwithdiminishedovarianreserve": {
+      "title": "In Vitro Fertilization versus Intrauterine Insemination for Cumulative Live Birth and Cost-Effectiveness in Older Low-Prognosis Women with Diminished Ovarian Reserve.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43014693/",
+      "first_listed": "2026-11-15"
+    },
+    "impactofartificialintelligenceinembryoselectiontoimprovepregnancyratespertransferinivfcyclesasystematicreviewandmetaanalysis": {
+      "title": "Impact of artificial intelligence in embryo selection to improve pregnancy rates per transfer in IVF cycles: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42914619/",
+      "first_listed": "2026-11-15"
+    },
+    "distinctassociatedfactorsfornumericalandstructuralchromosomalabnormalitiesinproductsofconceptionfollowingivficsi": {
+      "title": "Distinct Associated Factors for Numerical and Structural Chromosomal Abnormalities in Products of Conception Following IVF/ICSI.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43022334/",
+      "first_listed": "2026-11-15"
+    },
+    "differentstrategiesformedicalmanagementbeforefrozenembryotransferinpatientswithadenomyosis": {
+      "title": "Different strategies for medical management before frozen embryo transfer in patients with adenomyosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43020417/",
+      "first_listed": "2026-11-15"
+    },
+    "comparativeeffectivenessoflutealphasesupportstrategiesinnaturalcyclefrozenthawedembryotransferasystematicreviewandnetworkmetaanalysis": {
+      "title": "Comparative effectiveness of luteal phase support strategies in natural cycle frozen-thawed embryo transfer: a systematic review and network meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42962591/",
+      "first_listed": "2026-11-15"
+    },
+    "frommoretobettercausalinferenceanddigitalexperimentationintheageofai": {
+      "title": "From More to Better: Causal Inference and Digital Experimentation in the Age of AI",
+      "url": "https://www.semanticscholar.org/paper/693ba4ed6853a90eac0ad02f65b3d034c902e16f",
+      "first_listed": "2026-11-15"
+    },
+    "semiparametricinferenceformarginalwinoddswithcensoredtimetoeventoutcomes": {
+      "title": "Semiparametric Inference for Marginal Win Odds with Censored Time-to-Event Outcomes",
+      "url": "https://www.semanticscholar.org/paper/56d0decb0256adf22fe97f69f35a11e01c00cec3",
+      "first_listed": "2026-11-15"
+    },
+    "oralglucocorticoidsaddedtoildmodifyingtherapyinsystemicsclerosisassociatedinterstitiallungdiseaseatargettrialemulationstudyfromtheeustardatabase": {
+      "title": "Oral glucocorticoids added to ILD-modifying therapy in systemic sclerosis-associated interstitial lung disease: a target trial emulation study from the EUSTAR database.",
+      "url": "https://www.semanticscholar.org/paper/1b33184547937fd7fef77b35f40d6951a0ae5b22",
+      "first_listed": "2026-11-15"
+    },
+    "cardiovascularoutcomesinsemaglutideversustirzepatideuserswithobesityandatheroscleroticdiseaseatargettrialemulation": {
+      "title": "Cardiovascular Outcomes in Semaglutide Versus Tirzepatide Users With Obesity and Atherosclerotic Disease: A Target Trial Emulation.",
+      "url": "https://www.semanticscholar.org/paper/039031f3981745ffaa07cf3c614ca79145092ffa",
+      "first_listed": "2026-11-15"
+    },
+    "onthereproducibilityoftechnicalgameairesearch": {
+      "title": "On the Reproducibility of Technical Game AI Research",
+      "url": "https://www.semanticscholar.org/paper/770dd7b19808ac34e2156c58e06f361e16fd5e5f",
+      "first_listed": "2026-11-15"
+    },
+    "semiparametricinferenceinpaneldatawithinteractiveandhighdimensionalconfounding": {
+      "title": "Semiparametric Inference in Panel Data with Interactive and High-dimensional Confounding",
+      "url": "https://www.semanticscholar.org/paper/eab3baeb3423d7d3220b182c444acc813afb7ac2",
+      "first_listed": "2026-11-15"
+    },
+    "causalmachinelearningformultilevelstudieswithunmeasuredclusterlevelcovariatesviavariationalautoencoders": {
+      "title": "Causal Machine Learning for Multilevel Studies with Unmeasured Cluster-Level Covariates via Variational Autoencoders",
+      "url": "https://www.semanticscholar.org/paper/3309ca137a2fefc072ae70b467a1c7a22c095b36",
+      "first_listed": "2026-11-15"
+    },
+    "lostinthebinstreatmenteffectswithdiscretizedcovariates": {
+      "title": "Lost in the Bins: Treatment Effects with Discretized Covariates",
+      "url": "https://www.semanticscholar.org/paper/20ffac0b894a82dad1f9a9b13dce793e5fd65c22",
+      "first_listed": "2026-11-15"
+    },
+    "thyroidautoimmunityandpregnancylossreconcilingepidemiologicalriskmechanisticheterogeneityandthefailureofuniversaltreatment": {
+      "title": "Thyroid autoimmunity and pregnancy loss: reconciling epidemiological risk, mechanistic heterogeneity, and the failure of universal treatment",
+      "url": "https://www.semanticscholar.org/paper/6527aa1285302cc1663ff707d5f6c56b351147c0",
+      "first_listed": "2026-11-15"
+    },
+    "fertiliseradoptionstrategiesandhouseholdwelfareevidencefrompanelanalysisinghana": {
+      "title": "Fertiliser adoption strategies and household welfare: evidence from panel analysis in Ghana",
+      "url": "https://www.semanticscholar.org/paper/e4e4cc7330cc177763bb22bc287820ad4d8503b6",
+      "first_listed": "2026-11-15"
+    },
+    "dontmatchthenoisedistributionmatchingunderunknownmeasurementerrorwithanauditsample": {
+      "title": "Don't Match the Noise: Distribution Matching under Unknown Measurement Error with an Audit Sample",
+      "url": "https://www.semanticscholar.org/paper/fbdf264342b80af7b0088544ce199ff5560657c3",
+      "first_listed": "2026-11-15"
+    },
+    "environmentalexposuresandplacentaldysfunctioninpregnancyasystematicreviewandmechanisticsynthesisofmicroplasticsperandpolyfluoroalkylsubstancesphthalatesheatstressandairpollution": {
+      "title": "Environmental Exposures and Placental Dysfunction in Pregnancy: A Systematic Review and Mechanistic Synthesis of Microplastics, Per- and Polyfluoroalkyl Substances, Phthalates, Heat Stress, and Air Pollution",
+      "url": "https://www.semanticscholar.org/paper/02bed98ba4d954d98daa95ffb4563f959001e685",
+      "first_listed": "2026-11-15"
+    },
+    "evaluationofmachinelearningbasedpredictionofpregnancycomplicationsandadversebirthoutcomesusingroutinedata": {
+      "title": "Evaluation of machine learning-based prediction of pregnancy complications and adverse birth outcomes using routine data",
+      "url": "https://www.semanticscholar.org/paper/cc52508b24a86272a35705d68d86cb9da4093097",
+      "first_listed": "2026-11-15"
+    },
+    "recombinantlhsupplementationduringpposindiminishedovarianreserveapropensityscorematchedanalysis": {
+      "title": "Recombinant LH supplementation during PPOS in diminished ovarian reserve: a propensity score-matched analysis",
+      "url": "https://www.semanticscholar.org/paper/e02dd2840d3b4995d7c333d53ff223cbb03ca8cc",
+      "first_listed": "2026-11-15"
+    },
+    "mammalianspermselectioninvivoandinvitroanevolutionaryperspectiveonadvancedicsitechniques": {
+      "title": "Mammalian sperm selection in vivo and in vitro: an evolutionary perspective on advanced ICSI techniques.",
+      "url": "https://www.semanticscholar.org/paper/23cb97bdf0e5158963fb68fc7139079d978d5a7b",
+      "first_listed": "2026-11-15"
+    },
+    "spermdnafragmentationindexsemenqualityandassistedreproductivetechnologyoutcomesasystematicreviewandmetaanalysisofobservationalstudies": {
+      "title": "Sperm DNA Fragmentation Index, Semen Quality, and Assisted Reproductive Technology Outcomes: A Systematic Review and Meta-analysis of Observational Studies.",
+      "url": "https://www.semanticscholar.org/paper/8419682069fc8436ad8e75bf84dd87849c8f6d8f",
+      "first_listed": "2026-11-15"
+    },
+    "glucocorticoidtherapyinrecurrentimplantationfailurefromempiricalusetowardaproposedprecisionapproach": {
+      "title": "Glucocorticoid Therapy in Recurrent Implantation Failure: From Empirical Use Toward a Proposed Precision Approach",
+      "url": "https://www.semanticscholar.org/paper/b5a086eb19be8aa817bfa83464b7abbcd692764a",
+      "first_listed": "2026-11-15"
+    },
+    "agemodulatedassociationbetweenrecombinantlhsupplementationandongoingpregnancyandmiscarriagearealworldoverlapweightedivfcohortstudy": {
+      "title": "Age-modulated association between recombinant LH supplementation and ongoing pregnancy and miscarriage: a real-world overlap-weighted IVF cohort study",
+      "url": "https://www.semanticscholar.org/paper/48de975652e34cc0a43ae0fdc280466ec01f6cb5",
+      "first_listed": "2026-11-15"
+    },
+    "expertconsensusonovarianstimulationstrategiesforassistedreproductivetechnologyinsightsfromtheaseanregion": {
+      "title": "Expert consensus on ovarian stimulation strategies for assisted reproductive technology: insights from the ASEAN region",
+      "url": "https://www.semanticscholar.org/paper/40a459c4e89223eb20a91fde8d330ce1e2acd458",
+      "first_listed": "2026-11-15"
     }
   }
 }
