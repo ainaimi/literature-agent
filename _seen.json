@@ -2940,6 +2940,281 @@
       "title": "Expert consensus on ovarian stimulation strategies for assisted reproductive technology: insights from the ASEAN region",
       "url": "https://www.semanticscholar.org/paper/40a459c4e89223eb20a91fde8d330ce1e2acd458",
       "first_listed": "2026-11-15"
+    },
+    "launderedsurvivalwhentargettrialemulationdoesntemulateimplicationsforglp1receptoragonistsandcanceroutcomes": {
+      "title": "Laundered Survival: When Target Trial Emulation Doesn't Emulate-Implications for GLP-1 Receptor Agonists and Cancer Outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43064262/",
+      "first_listed": "2026-11-22"
+    },
+    "individualtreatmenteffectestimationbasedonai": {
+      "title": "Individual Treatment Effect Estimation Based on AI.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43052649/",
+      "first_listed": "2026-11-22"
+    },
+    "interpretingunanchoredmatchingadjustedindirectcomparisonswherecomparativeevidenceendsandcausalinferencebegins": {
+      "title": "Interpreting Unanchored Matching-Adjusted Indirect Comparisons: Where Comparative Evidence Ends and Causal Inference Begins.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057674/",
+      "first_listed": "2026-11-22"
+    },
+    "targettrialemulationapracticalintroductionforhepatologyresearch": {
+      "title": "Target Trial Emulation: A Practical Introduction for Hepatology Research.",
+      "url": "https://www.semanticscholar.org/paper/3410395ab382fd94924e144d4c6b80075c4c5527",
+      "first_listed": "2026-11-22"
+    },
+    "losstofollowupduringtuberculosistreatmentand5yearmortalityinbrazilatargettrialemulation": {
+      "title": "Loss to follow-up during tuberculosis treatment and 5-year mortality in Brazil: A target trial emulation.",
+      "url": "https://www.semanticscholar.org/paper/f5a900690d32e87fdcfb831334047dfca580e080",
+      "first_listed": "2026-11-22"
+    },
+    "improvedinverseprobabilityweightingestimationanditsapplicationtopredictivecovariates": {
+      "title": "Improved inverse probability weighting estimation and its application to predictive covariates.",
+      "url": "https://www.semanticscholar.org/paper/00c0cad13c527038ad81caa71c0f2864bc1327b7",
+      "first_listed": "2026-11-22"
+    },
+    "informativelocalaveragetreatmenteffectsusingpropensityscores": {
+      "title": "Informative Local Average Treatment Effects Using Propensity Scores",
+      "url": "https://www.semanticscholar.org/paper/c9c7772c3fd99e1abaf7650794f4a2aa007185d4",
+      "first_listed": "2026-11-22"
+    },
+    "inferenceforheterogeneoustreatmenteffectswithdeepsurvivallearners": {
+      "title": "Inference for Heterogeneous Treatment Effects with Deep Survival Learners",
+      "url": "https://www.semanticscholar.org/paper/37afff0a2746161c485545d472876ae5682a6fc9",
+      "first_listed": "2026-11-22"
+    },
+    "cateomicsmodelselectionandensemblingforheterogeneoustreatmenteffectestimationfromhighdimensionalomicsdata": {
+      "title": "CATEomics: model selection and ensembling for heterogeneous treatment effect estimation from high-dimensional omics data",
+      "url": "https://www.semanticscholar.org/paper/6a36ab6da66624be508f179d5baccbeefff6ae0f",
+      "first_listed": "2026-11-22"
+    },
+    "stereotacticbodyradiationtherapyvssurgeryforstageianonsmallcelllungcancer": {
+      "title": "Stereotactic Body Radiation Therapy vs Surgery for Stage IA Non-Small Cell Lung Cancer.",
+      "url": "https://www.semanticscholar.org/paper/3bc4b3736be5dfa7e1263478f64cf2cda9c025af",
+      "first_listed": "2026-11-22"
+    },
+    "artificialintelligenceinenvironmentalepidemiologycurrentapplicationsmethodologicalrisksandfuturedirections": {
+      "title": "Artificial Intelligence in Environmental Epidemiology: Current Applications, Methodological Risks, and Future Directions",
+      "url": "https://www.semanticscholar.org/paper/b4a44679791ed061612fd940a8a6768fe25adae7",
+      "first_listed": "2026-11-22"
+    },
+    "stateofthescienceofendocrinedisruptingchemicals2026": {
+      "title": "State of the Science of Endocrine-Disrupting Chemicals 2026",
+      "url": "https://www.semanticscholar.org/paper/5f2e9d5c59a2383e21d570da103ec5fff2746d6b",
+      "first_listed": "2026-11-22"
+    },
+    "antiosteoporosistherapyafterhipfractureandtheriskofmortalityandsubsequentfractureatargettrialemulation": {
+      "title": "Anti-osteoporosis therapy after hip fracture and the risk of mortality and subsequent fracture: a target trial emulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43064845/",
+      "first_listed": "2026-11-22"
+    },
+    "interventionsforwomenwithendometriomapriortoassistedreproductivetechnology": {
+      "title": "Interventions for women with endometrioma prior to assisted reproductive technology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43042747/",
+      "first_listed": "2026-11-22"
+    },
+    "defininganalyticpopulationsinrandomizedtrialsrevisitingtheroleofintentiontotreat": {
+      "title": "Defining Analytic Populations in Randomized Trials: Revisiting the Role of Intention to Treat.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43055107/",
+      "first_listed": "2026-11-22"
+    },
+    "selectioncolliderbiasinrheumatology": {
+      "title": "Selection Collider Bias in Rheumatology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035236/",
+      "first_listed": "2026-11-22"
+    },
+    "inositolforinfertilewomenwithpolycysticovarysyndrome": {
+      "title": "Inositol for infertile women with polycystic ovary syndrome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43049177/",
+      "first_listed": "2026-11-22"
+    },
+    "acrylamideexposuredisruptssertolicellderivedhormonesvianfbpathwayevidencefrompopulationstudiesandfunctionalvalidation": {
+      "title": "Acrylamide exposure disrupts Sertoli cell-derived hormones via NF-κB pathway: Evidence from population studies and functional validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43014952/",
+      "first_listed": "2026-11-22"
+    },
+    "exposuretofineparticulatematterduringpregnancyandpostpartumpsychologicalfunctioningintheechocohorteffectmodificationbybodymassindex": {
+      "title": "Exposure to fine particulate matter during pregnancy and postpartum psychological functioning in the ECHO Cohort: Effect modification by body mass index.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039175/",
+      "first_listed": "2026-11-22"
+    },
+    "californiapetroleumrefineryretirementsasanaturalexperimenttoassesseffectsonadversebirthoutcomes": {
+      "title": "California petroleum refinery retirements as a natural experiment to assess effects on adverse birth outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43005994/",
+      "first_listed": "2026-11-22"
+    },
+    "earlypregnancyexposuretopolycyclicaromatichydrocarbonsandphthalateslinearandnonlinearassociationswithfetalgrowthinachinesebirthcohort": {
+      "title": "Early pregnancy exposure to polycyclic aromatic hydrocarbons and phthalates: linear and nonlinear associations with fetal growth in a Chinese birth cohort.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42957040/",
+      "first_listed": "2026-11-22"
+    },
+    "earlypregnancyexposuretoperandpolyfluoroalkylsubstancesandhypertensivedisordersofpregnancyacohortstudyinchina": {
+      "title": "Early pregnancy exposure to per- and polyfluoroalkyl substances and hypertensive disorders of pregnancy: A cohort study in China.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42863649/",
+      "first_listed": "2026-11-22"
+    },
+    "preeclampsiascreeningandpreventionimplementingfigoguidelinesinathaipopulation": {
+      "title": "Pre-eclampsia screening and prevention: Implementing FIGO guidelines in a Thai population.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43040783/",
+      "first_listed": "2026-11-22"
+    },
+    "examiningtheintersectionofextremeheatexposuressocialdeterminantsofhealthandadversepregnancyoutcomesascopingreview": {
+      "title": "Examining the intersection of extreme heat exposures, social determinants of health, and adverse pregnancy outcomes: a scoping review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43064113/",
+      "first_listed": "2026-11-22"
+    },
+    "optimizingiuievidencebasedguidanceforuseofaddonsandvariationsiniuitreatmentabritishfertilitysocietypolicyandpracticeguideline": {
+      "title": "Optimizing IUI: evidence-based guidance for use of add-ons and variations in IUI treatment, a British Fertility Society policy and practice guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43055207/",
+      "first_listed": "2026-11-22"
+    },
+    "endometrialfertilitymanagementofadenomyosisingynecologyandinfertility": {
+      "title": "Endometrial fertility. Management of adenomyosis in gynecology and infertility.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057606/",
+      "first_listed": "2026-11-22"
+    },
+    "beyondageandovarianreserveaprospectivestudyexploringinflammatoryandcyclespecificbiomarkerstoenhanceivfoutcomeprediction": {
+      "title": "Beyond age and ovarian reserve: a prospective study exploring inflammatory and cycle-specific biomarkers to enhance IVF outcome prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43045943/",
+      "first_listed": "2026-11-22"
+    },
+    "harvestingtheoutlierdevelopmentalpotentialofoocytesfromearlydominantfolliclesinwomenwithalowovarianreserve": {
+      "title": "Harvesting the outlier: developmental potential of oocytes from early dominant follicles in women with a low ovarian reserve.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42854415/",
+      "first_listed": "2026-11-22"
+    },
+    "microplasticsandnanoplasticsinfollicularfluidandinvitrofertilisationoutcomesaprospectivecohortstudy": {
+      "title": "Microplastics and Nanoplastics in Follicular Fluid and in Vitro Fertilisation Outcomes: A Prospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43051300/",
+      "first_listed": "2026-11-22"
+    },
+    "gonadotrophinreleasinghormoneagonistaromataseinhibitorpretreatmentbeforefrozenembryotransferinpatientswithendometriosisadenomyosisorboth": {
+      "title": "Gonadotrophin releasing hormone agonist-aromatase inhibitor pretreatment before frozen embryo transfer in patients with endometriosis, adenomyosis, or both.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42892070/",
+      "first_listed": "2026-11-22"
+    },
+    "thechallengeofadenomyosisacrosstheartjourneyinsightsfromthenaplesworkshopgroup": {
+      "title": "The challenge of Adenomyosis across the ART journey: insights from the Naples Workshop group.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035194/",
+      "first_listed": "2026-11-22"
+    },
+    "clusteringofmaternalandperinatalcomplicationsfollowingfreshandfrozenembryotransferinfirsttimemothersapopulationbasedcohortstudy": {
+      "title": "Clustering of Maternal and Perinatal Complications Following Fresh and Frozen Embryo Transfer in First-Time Mothers: A Population-Based Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43040833/",
+      "first_listed": "2026-11-22"
+    },
+    "causaleffectestimationunderuncertainstatisticalsurrogacy": {
+      "title": "Causal Effect Estimation Under Uncertain Statistical Surrogacy",
+      "url": "https://arxiv.org/abs/2611.26289v1",
+      "first_listed": "2026-11-22"
+    },
+    "realworldeffectivenessofnirsevimaboverthreersvseasonsinanintegratedhealthcaresystematargettrialemulationstudy": {
+      "title": "Real-world effectiveness of nirsevimab over three RSV seasons in an integrated health care system: a target trial emulation study",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367940",
+      "first_listed": "2026-11-22"
+    },
+    "theendometrialmicrobiomeandreproductiveoutcomesfollowingassistedreproductivetechnologiesasystematicreview": {
+      "title": "The endometrial microbiome and reproductive outcomes following assisted reproductive technologies: A systematic review.",
+      "url": "https://www.semanticscholar.org/paper/51c30faba15be7f28e4c59319eac68ab904c3bfe",
+      "first_listed": "2026-11-22"
+    },
+    "effectivenessoffinerenoneforproteinuriareductioniniganephropathyamulticentertargettrialemulation": {
+      "title": "Effectiveness of finerenone for proteinuria reduction in IgA nephropathy: A multicenter target trial emulation",
+      "url": "https://www.semanticscholar.org/paper/bbaf30bbba255d7c563f1ffaa16fae159897bcdc",
+      "first_listed": "2026-11-22"
+    },
+    "exvivolungperfusionandallograftfailureafterlungtransplantationanationaltargettrialemulation": {
+      "title": "Ex Vivo Lung Perfusion and Allograft Failure After Lung Transplantation: A National Target Trial Emulation.",
+      "url": "https://www.semanticscholar.org/paper/52be541fb4b7e0da8a8caa0cc78f4db3d5391b0c",
+      "first_listed": "2026-11-22"
+    },
+    "symmetriesofcounterfactualsidentificationandtestabilityofcounterfactualmapsfromcovariateheterogeneity": {
+      "title": "Symmetries of Counterfactuals: Identification and Testability of Counterfactual Maps from Covariate Heterogeneity",
+      "url": "https://www.semanticscholar.org/paper/a46a199e1dff99d45ad122870a31eac33218baf9",
+      "first_listed": "2026-11-22"
+    },
+    "canwereplicateyourfindingsassessingtheavailabilityofreproducibilityassetsinmachinelearningbasedconcreteresearch": {
+      "title": "\"Can we replicate your findings?\" Assessing the availability of reproducibility assets in machine learning-based concrete research",
+      "url": "https://www.semanticscholar.org/paper/9261285bbca37608c9d8f994dd2a1660cd77a1ce",
+      "first_listed": "2026-11-22"
+    },
+    "theitetransformerapretrainedfoundationmodelforpredictingindividualizedtreatmenteffectsfromelectronichealthrecords": {
+      "title": "The ITE-Transformer: A pre-trained foundation model for predicting individualized treatment effects from electronic health records",
+      "url": "https://www.semanticscholar.org/paper/9415f71caff531fd12b7c0656c8f7cf5f34c83a3",
+      "first_listed": "2026-11-22"
+    },
+    "randomizationprotectstheaveragenotthetrialchancecovariateimbalanceandacalibrationofbalancepvaluesatthedesignstage": {
+      "title": "Randomization protects the average, not the trial: chance covariate imbalance and a calibration of balance $P$ values at the design stage",
+      "url": "https://www.semanticscholar.org/paper/45a470378d3fdbf044835f4b72b59bfc3352a308",
+      "first_listed": "2026-11-22"
+    },
+    "immigrationandmechanismsofselectionbiasinelectronichealthrecordlinkedgenomicsresearch": {
+      "title": "Immigration and Mechanisms of Selection Bias in Electronic Health Record-Linked Genomics Research",
+      "url": "https://www.semanticscholar.org/paper/b96a3f048a14366e0bc3ea94d6547d4ac6283e39",
+      "first_listed": "2026-11-22"
+    },
+    "cosiaframeworkforrobustlyvalidinference": {
+      "title": "COSI: A Framework for Robustly Valid Inference",
+      "url": "https://www.semanticscholar.org/paper/03e58b5d6ee09c35c69d6df2b00bffbedce21038",
+      "first_listed": "2026-11-22"
+    },
+    "leakagesafeexplainableaiandensemblefeatureselectionforearlychronickidneydiseasepredictionusingminimalbiomarkers": {
+      "title": "Leakage-Safe Explainable AI and Ensemble Feature Selection for Early Chronic Kidney Disease Prediction Using Minimal Biomarkers",
+      "url": "https://www.semanticscholar.org/paper/311e2cb9dd1cfc380039f8fb51831c5288046b76",
+      "first_listed": "2026-11-22"
+    },
+    "degreeoffoodprocessinginthedietisassociatedwithhigherendocrinedisruptingchemicalbiomarkerconcentrationsinpregnantwomen": {
+      "title": "Degree of Food Processing\nin the Diet is Associated\nwith Higher Endocrine-Disrupting Chemical Biomarker Concentrations\nin Pregnant Women",
+      "url": "https://www.semanticscholar.org/paper/b363ac84d5739d2fcd1769780155844e33a6612d",
+      "first_listed": "2026-11-22"
+    },
+    "environmentalchemicalandpsychosocialstressexposuresduringpregnancyandchildbehavioralproblemsthrough10yearsofageinasouthafricanbirthcohort": {
+      "title": "Environmental Chemical and Psychosocial Stress Exposures during Pregnancy and Child Behavioral Problems through 10 Years of Age in a South African Birth Cohort",
+      "url": "https://www.semanticscholar.org/paper/30a400eba393b56b98e79f5224201d18c860de4d",
+      "first_listed": "2026-11-22"
+    },
+    "embryocryostoragedurationandfetalgrowthoutcomesaftersingleblastocystfrozenembryotransferaretrospectivecohortstudy": {
+      "title": "Embryo cryostorage duration and fetal growth outcomes after single-blastocyst frozen embryo transfer: a retrospective cohort study",
+      "url": "https://www.semanticscholar.org/paper/0ae793a00df6b97caba8aa2a3658acdf945ac31d",
+      "first_listed": "2026-11-22"
+    },
+    "refiningtheantepartumriskstratificationparadigmforpreeclampsiaintegratingcontemporarybiomarkersignatureswithlowdoseacetylsalicylicacidprophylaxistobridgethetranslationalgapbetweenpredictionandprevention": {
+      "title": "Refining the Antepartum Risk Stratification Paradigm for Preeclampsia: Integrating Contemporary Biomarker Signatures with Low-Dose Acetylsalicylic Acid Prophylaxis to Bridge the Translational Gap Between Prediction and Prevention",
+      "url": "https://www.semanticscholar.org/paper/8aaaaaafea077e38c27fbdb5066ff3f6508c4a16",
+      "first_listed": "2026-11-22"
+    },
+    "theultratrialtransvaginalovarianablationinwomenwithinfertilityrelatedtopolyendocrinemetabolicovariansyndromeclinicaloutcomesandobservedhormonalassociationsat12months": {
+      "title": "The ULTRA trial: Transvaginal ovarian ablation in women with infertility related to polyendocrine metabolic ovarian syndrome: clinical outcomes and observed hormonal associations at 12 months",
+      "url": "https://www.semanticscholar.org/paper/4d85cd778c3a2a311e75c101b539f39431bfbceb",
+      "first_listed": "2026-11-22"
+    },
+    "ovarianreserveafterchemotherapyinchildrenfirstresultsofaprospectivecohortstudy": {
+      "title": "Ovarian reserve after chemotherapy in children: First results of a prospective cohort study",
+      "url": "https://www.semanticscholar.org/paper/9618b96ee2a20448537acd54453360e3a650a262",
+      "first_listed": "2026-11-22"
+    },
+    "fromfertilitysparingtreatmenttolivebirthanivfbasedcohortstudyofendometrialneoplasia": {
+      "title": "From fertility-sparing treatment to live birth: an IVF-based cohort study of endometrial neoplasia",
+      "url": "https://www.semanticscholar.org/paper/d9589371f0f97bf9009bca0163d5e7db03d6a5ae",
+      "first_listed": "2026-11-22"
+    },
+    "impactofcleavagestagenucleationstatusinhumanembryosonblastocystutilisationandsubsequentpregnancyoutcomes": {
+      "title": "Impact of cleavage-stage nucleation status in human embryos on blastocyst utilisation and subsequent pregnancy outcomes",
+      "url": "https://www.semanticscholar.org/paper/e07c7bdb2855e83c749f3ee7dcdcbf5c03efe478",
+      "first_listed": "2026-11-22"
+    },
+    "proteinsourcefoodsandmalesemenqualityspermfunctionandfertilityoutcomesasystematicreview": {
+      "title": "Protein-source foods and male semen quality, sperm function, and fertility outcomes: a systematic review",
+      "url": "https://www.semanticscholar.org/paper/01d6a120d8e49b47b4cfce33b5bc421d3ba15aa6",
+      "first_listed": "2026-11-22"
+    },
+    "clinicalreproductiveoutcomesassociatedwithmalediabetesandglycemicstatusasystematicreviewbystageofreproductivecare": {
+      "title": "Clinical Reproductive Outcomes Associated with Male Diabetes and Glycemic Status: A Systematic Review by Stage of Reproductive Care",
+      "url": "https://www.semanticscholar.org/paper/e24dfa904b2c30190c762c750ef4605d67dd1d05",
+      "first_listed": "2026-11-22"
+    },
+    "statinsforthepreventionofdementiaamongoldermaleunitedstatesveteransatargettrialemulation": {
+      "title": "Statins for the Prevention of Dementia Among Older Male United States Veterans: A Target Trial Emulation.",
+      "url": "https://www.semanticscholar.org/paper/24e1ac381a5cc55fed3ae64a0f8b8699e9bb6465",
+      "first_listed": "2026-11-22"
     }
   }
 }
