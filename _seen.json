@@ -3215,6 +3215,281 @@
       "title": "Statins for the Prevention of Dementia Among Older Male United States Veterans: A Target Trial Emulation.",
       "url": "https://www.semanticscholar.org/paper/24e1ac381a5cc55fed3ae64a0f8b8699e9bb6465",
       "first_listed": "2026-11-22"
+    },
+    "addressingmissingexposuresincausalinferenceapracticalguide": {
+      "title": "Addressing Missing Exposures in Causal Inference: A Practical Guide",
+      "url": "https://www.semanticscholar.org/paper/21de4b08b7e970cfeda70c394345dee93b6b95cb",
+      "first_listed": "2026-11-29"
+    },
+    "acomparisonofknotpointscreeningalgorithmsforhighlyadaptivelasso": {
+      "title": "A comparison of knot point screening algorithms for highly adaptive lasso",
+      "url": "https://www.semanticscholar.org/paper/376870102dadaae9f884c98478b64a0acdc88074",
+      "first_listed": "2026-11-29"
+    },
+    "whatshouldanexperimentmeasurecombiningashorttermexperimentwithconfoundedobservationaldatatoidentifylongtermtreatmenteffects": {
+      "title": "What Should an Experiment Measure? Combining a Short-Term Experiment with Confounded Observational Data to Identify Long-Term Treatment Effects",
+      "url": "https://www.semanticscholar.org/paper/b2f72bb6958e826cf90875dc7ab9f8241447bf45",
+      "first_listed": "2026-11-29"
+    },
+    "artificialintelligenceandcausationfrompredictiontocausalinferenceinbiomedicalresearch": {
+      "title": "Artificial intelligence and causation: from prediction to causal inference in biomedical research.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085651/",
+      "first_listed": "2026-11-29"
+    },
+    "renalsafetyofantistaphylococcalpenicillinsversuscefazolininmethicillinsusceptiblestaphylococcusaureusbacteremiaacausalmachinelearningtargettrialemulation": {
+      "title": "Renal Safety of Antistaphylococcal Penicillins Versus Cefazolin in Methicillin-Susceptible Staphylococcus aureus Bacteremia: A Causal Machine Learning Target Trial Emulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073633/",
+      "first_listed": "2026-11-29"
+    },
+    "comparativeeffectivenessofinitiatingnifedipineversuslabetalolinearlygestationforchronichypertensioninpregnancy": {
+      "title": "Comparative effectiveness of initiating nifedipine versus labetalol in early gestation for chronic hypertension in pregnancy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43072612/",
+      "first_listed": "2026-11-29"
+    },
+    "individualizationofthefshstartingdoseinivficsiriskstratificationratherthanprecisionmedicineacriticalnarrativereview": {
+      "title": "Individualization of the FSH starting dose in IVF/ICSI: risk stratification rather than precision medicine- A critical narrative review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079081/",
+      "first_listed": "2026-11-29"
+    },
+    "introducingcleanartaresearchprogramtoreducetoxicexposuresinassistedreproductivetechnologies": {
+      "title": "Introducing CleanART: a research program to reduce toxic exposures in assisted reproductive technologies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103498/",
+      "first_listed": "2026-11-29"
+    },
+    "identificationmultiplicityacrossstudydesigns": {
+      "title": "Identification multiplicity across study designs",
+      "url": "https://www.semanticscholar.org/paper/f7100e3e194594d84bb7532d73c20cba71eec464",
+      "first_listed": "2026-11-29"
+    },
+    "bslimbartsparselinearinteractionsmodelforheterogeneoustreatmenteffects": {
+      "title": "B-SLIM: BART Sparse Linear Interactions Model for Heterogeneous Treatment Effects",
+      "url": "https://www.semanticscholar.org/paper/381eb6f03b9b1d8cba61a57e2b864ce8330b4727",
+      "first_listed": "2026-11-29"
+    },
+    "adaptiveexperimentswithobservationaldataefficientexperimentaldesignandasymptotictimeuniforminferenceforlongtermtreatmenteffects": {
+      "title": "Adaptive experiments with observational data: Efficient experimental design and asymptotic time-uniform inference for long-term treatment effects",
+      "url": "https://www.semanticscholar.org/paper/3af1cd2177a93a62c360285b7dd42fa2690fc77b",
+      "first_listed": "2026-11-29"
+    },
+    "towardscausalpredictionmodelstoguidepersonalisedclinicaldecisions": {
+      "title": "Towards causal prediction models to guide personalised clinical decisions",
+      "url": "https://www.semanticscholar.org/paper/a8c45dda8911cc6a56aa460dc7ec377edef74ca6",
+      "first_listed": "2026-11-29"
+    },
+    "sharpsensitivityboundsandmaximinpolicylearningunderviolationsofprincipalignorability": {
+      "title": "Sharp sensitivity bounds and maximin policy learning under violations of principal ignorability",
+      "url": "https://www.semanticscholar.org/paper/8c6bba419ba2db0e7609d0e9aa080cce31db2de0",
+      "first_listed": "2026-11-29"
+    },
+    "addressingthebiologicalandenvironmentaldimensionsofhumanreproductivedecline": {
+      "title": "Addressing the biological and environmental dimensions of human reproductive decline",
+      "url": "https://www.semanticscholar.org/paper/6fe3e6ee3d67206e77b1d37ada752b61af85c8fc",
+      "first_listed": "2026-11-29"
+    },
+    "relativeserumfshchangeduringcontrolledovarianstimulationandembryologicalclinicalandperinataloutcomesinivficsiaretrospectivecohortstudy": {
+      "title": "Relative serum FSH change during controlled ovarian stimulation and embryological, clinical, and perinatal outcomes in IVF/ICSI: a retrospective cohort study",
+      "url": "https://www.semanticscholar.org/paper/f6ac336cdd80a617aa9e716857f5e5ed6926b7e2",
+      "first_listed": "2026-11-29"
+    },
+    "ovarifyageneralizabledeeplearningmethodfortheautomaticcharacterizationofovarianmorphologyonpelvicultrasonography": {
+      "title": "Ovarify: a generalizable deep learning method for the automatic characterization of ovarian morphology on pelvic ultrasonography",
+      "url": "https://www.semanticscholar.org/paper/ed4ed8e4d4166088485cc14fb142599cf4017d22",
+      "first_listed": "2026-11-29"
+    },
+    "comparingrandomizedtrials": {
+      "title": "Comparing randomized trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43069536/",
+      "first_listed": "2026-11-29"
+    },
+    "challengesandnewinsightsonestimatingtheeffectofreinterventionafterevar": {
+      "title": "Challenges and new insights on estimating the effect of reintervention after EVAR.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098641/",
+      "first_listed": "2026-11-29"
+    },
+    "reassessingalbuminbaseddelayofdiabeticfootulcersurgeryatargettrialemulationofalowvalueclinicalpractice": {
+      "title": "Reassessing Albumin-Based Delay of Diabetic Foot Ulcer Surgery: A Target Trial Emulation of a Low-Value Clinical Practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096683/",
+      "first_listed": "2026-11-29"
+    },
+    "betablockersincombinationwithchemotherapyandbreastcancersurvivalprotocolofanemulatedtargettrialinnorwayleveragingbothprevalentusersandnonusersattimezero": {
+      "title": "Beta-blockers in combination with chemotherapy and breast cancer survival: protocol of an emulated target trial in Norway leveraging both prevalent users and non-users at time zero.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085983/",
+      "first_listed": "2026-11-29"
+    },
+    "identifyingmoderatorsandcharacterizingrespondersubgroupsofcomplementaryandintegrativehealthtreatmentamongactivedutyservicememberswithchronicpainasecondaryanalysisofaquasiexperimentalcohortstudyusingacausalforestapproach": {
+      "title": "Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107336/",
+      "first_listed": "2026-11-29"
+    },
+    "individualizedtreatmenteffectsofsteroidsinveteranshospitalizedwithcovid19anationalmachinelearninganalysis": {
+      "title": "Individualized Treatment Effects of Steroids in Veterans Hospitalized With COVID-19: A National Machine Learning Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105850/",
+      "first_listed": "2026-11-29"
+    },
+    "precisionperiodontaltherapyleveragingartificialintelligence": {
+      "title": "Precision periodontal therapy leveraging artificial intelligence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099664/",
+      "first_listed": "2026-11-29"
+    },
+    "prenatalperandpolyfluoroalkylsubstancesandbodymassindextrajectoriesinchildhoodapplicationofmultiphasegrowthmixturemodelsacrosstheechocohort": {
+      "title": "Prenatal Per- and Polyfluoroalkyl Substances and Body Mass Index Trajectories in Childhood: Application of Multiphase Growth Mixture Models across the ECHO Cohort.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076728/",
+      "first_listed": "2026-11-29"
+    },
+    "hospitalvariationinpregnancyoutcomesamongwomenwithgestationaldiabetesastatewidecohortstudyusingbayesianmodels": {
+      "title": "Hospital Variation in Pregnancy Outcomes Among Women With Gestational Diabetes: A Statewide Cohort Study Using Bayesian Models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102109/",
+      "first_listed": "2026-11-29"
+    },
+    "associationbetweenpreeclampsiaandintrahepaticcholestasisofpregnancyabidirectionalmendelianrandomizationandretrospectivecohortstudy": {
+      "title": "Association Between Preeclampsia and Intrahepatic Cholestasis of Pregnancy: A Bidirectional Mendelian Randomization and Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107225/",
+      "first_listed": "2026-11-29"
+    },
+    "diagnosisandmanagementofadenomyosisanditsimpactonartaninternationalexpertconsensusfromgynfoch2025": {
+      "title": "Diagnosis and management of adenomyosis and its impact on ART-an international expert consensus from GynFoch 2025.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102288/",
+      "first_listed": "2026-11-29"
+    },
+    "myoinositolsupplementationandreproductiveoutcomesinwomenwithandwithoutpolyendocrinemetabolicovariansyndromepmosasystematicreview": {
+      "title": "Myo-Inositol Supplementation and Reproductive Outcomes in Women With and Without Polyendocrine metabolic ovarian syndrome (PMOS): A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098270/",
+      "first_listed": "2026-11-29"
+    },
+    "oocytebornealterationsinextraembryonictissuednamethylationofday14embryosinsightsfromaninvitroinvivobovinemodel": {
+      "title": "Oocyte-borne alterations in extraembryonic tissue DNA methylation of day 14 embryos: insights from an in vitro - in vivo bovine model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083874/",
+      "first_listed": "2026-11-29"
+    },
+    "greaterperceivedpartnersupportisassociatedwithhigherfecundability": {
+      "title": "Greater Perceived Partner Support Is Associated With Higher Fecundability.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43081970/",
+      "first_listed": "2026-11-29"
+    },
+    "repeatedmeasurementsofurinarypolycyclicaromatichydrocarbonmetabolitesinrelationtoovarianreserveandinvitrofertilizationoutcomesaprospectivecohortstudy": {
+      "title": "Repeated measurements of urinary polycyclic aromatic hydrocarbon metabolites in relation to ovarian reserve and in vitro fertilization outcomes: A prospective cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42977143/",
+      "first_listed": "2026-11-29"
+    },
+    "associationbetweenhypertensivedisordersofpregnancyandriskofnonischaemiccardiovasculardiseasenationwideregisterbasedcohortstudy": {
+      "title": "Association between hypertensive disorders of pregnancy and risk of non-ischaemic cardiovascular disease: nationwide, register based cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078548/",
+      "first_listed": "2026-11-29"
+    },
+    "doesmoderatetosevereendometriosisimpactassistedreproductivetechnologyoutcomesinwomenbelongingtotheposeidon3and4groupsacohortstudy": {
+      "title": "Does moderate to severe endometriosis impact assisted reproductive technology outcomes in women belonging to the POSEIDON 3 and 4 groups? A cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106827/",
+      "first_listed": "2026-11-29"
+    },
+    "hyaluronicacidandotheradherencecompoundsinembryotransfermediaforassistedreproductivetechnologies": {
+      "title": "Hyaluronic acid and other adherence compounds in embryo transfer media for assisted reproductive technologies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096135/",
+      "first_listed": "2026-11-29"
+    },
+    "potentialrisksofassistedreproductivetherapiesonmaternalandoffspringhealthanumbrellareview": {
+      "title": "Potential risks of assisted reproductive therapies on maternal and offspring health: an umbrella review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086579/",
+      "first_listed": "2026-11-29"
+    },
+    "managementofdiffuseadenomyosispriortofrozenembryotransferpathophysiologydiagnosisandclinicalimpact": {
+      "title": "Management of Diffuse Adenomyosis Prior to Frozen Embryo Transfer: Pathophysiology, Diagnosis, and Clinical Impact.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078439/",
+      "first_listed": "2026-11-29"
+    },
+    "lumigolixversusganirelixincontrolledovarianhyperstimulationforassistedreproductivetechnologies": {
+      "title": "Lumigolix versus Ganirelix in Controlled Ovarian Hyperstimulation for Assisted Reproductive Technologies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076476/",
+      "first_listed": "2026-11-29"
+    },
+    "metabolicprofilesandinsulintherapyrequirementsamongpregnantwomenwithgestationaldiabetesmellitusandtype2diabetesacrossselfidentifiedraceethnicgroupsinbrooklynnewyorkunitedstates": {
+      "title": "Metabolic Profiles and Insulin Therapy Requirements among Pregnant Women with Gestational Diabetes Mellitus and Type 2 Diabetes across Self-Identified Race/Ethnic Groups in Brooklyn, New York, United States.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057316/",
+      "first_listed": "2026-11-29"
+    },
+    "predictingacutefoodcrisesanddiscoveringactionabledriverswithcausalmachinelearning": {
+      "title": "Predicting acute food crises and discovering actionable drivers with causal machine learning",
+      "url": "https://arxiv.org/abs/2611.34629v1",
+      "first_listed": "2026-11-29"
+    },
+    "modelingdosemodificationeffectsinrealworlddataacausalinferencecasestudyofimatinibinchronicmyeloidleukemia": {
+      "title": "Modeling dose modification effects in real-world data: a causal inference case study of imatinib in chronic myeloid leukemia",
+      "url": "https://www.semanticscholar.org/paper/7026dab5634c7751ac614c2bc49c65fec4b94879",
+      "first_listed": "2026-11-29"
+    },
+    "earlyphosphaterepletionandventilatorfreedaysinhypophosphatemiccriticalillnessatargettrialemulation": {
+      "title": "Early phosphate repletion and ventilator-free days in hypophosphatemic critical illness: a target trial emulation.",
+      "url": "https://www.semanticscholar.org/paper/73d91a584aad62b57ff4b913c9022cced2662fa4",
+      "first_listed": "2026-11-29"
+    },
+    "ep1233safetyandeffectivenessofextendedtemozolomidechemotherapyinglioblastomapatientsatargettrialemulation": {
+      "title": "EP12.33 Safety and effectiveness of extended temozolomide chemotherapy in glioblastoma patients, a target trial emulation",
+      "url": "https://www.semanticscholar.org/paper/4aa2bcc0d4946b9d50b29557cbd74bdecdacf4f9",
+      "first_listed": "2026-11-29"
+    },
+    "routineureteralstentingafterureteroscopypracticevariationandthelimitsofatargettrialemulationin28482proceduresinabrazilianpayercohort": {
+      "title": "Routine ureteral stenting after ureteroscopy: practice variation and the limits of a target trial emulation in 28,482 procedures in a Brazilian payer cohort.",
+      "url": "https://www.semanticscholar.org/paper/aa85700ef92cc51635b58a349c91161796de24d2",
+      "first_listed": "2026-11-29"
+    },
+    "goodenoughmodelreproducibilityapracticalguideforearlycareerscholarsinsocioenvironmentalmodelling": {
+      "title": "\"Good enough\" model reproducibility: A practical guide for early career scholars in socio-environmental modelling",
+      "url": "https://www.semanticscholar.org/paper/0999f32326228bd18ee6ce0339c9bac0143bbfdd",
+      "first_listed": "2026-11-29"
+    },
+    "implementationreadinessofartificialintelligencemodelsforpredictingfuturesportsinjuriesasystematicreviewandmetaresearchaudit": {
+      "title": "Implementation readiness of artificial intelligence models for predicting future sports injuries: a systematic review and meta-research audit",
+      "url": "https://www.semanticscholar.org/paper/88eed389794bd862e2e2e71b4e00537b016efc46",
+      "first_listed": "2026-11-29"
+    },
+    "geodesiccausalforestslearningheterogeneoustreatmenteffectsforrandomobjects": {
+      "title": "Geodesic Causal Forests: Learning Heterogeneous Treatment Effects for Random Objects",
+      "url": "https://www.semanticscholar.org/paper/da196f3744c103f25d2e20425a1438e79838916d",
+      "first_listed": "2026-11-29"
+    },
+    "op012thrombectomyimprovesfunctionaloutcomeinlargecorestrokepartlybypreventingseverecerebraledemaarealworldmediationanalysis": {
+      "title": "OP012: Thrombectomy Improves Functional Outcome in Large Core Stroke Partly by Preventing Severe Cerebral Edema: A Real-World Mediation Analysis",
+      "url": "https://www.semanticscholar.org/paper/3b0a81017b81c1715256b32bf805d1e082f46360",
+      "first_listed": "2026-11-29"
+    },
+    "localcausaldiscoveryinepidemiologyquantifyingthedirecteffectofdiabetesonsevereliverfibrosisinpatientswithviralhepatitis": {
+      "title": "Local causal discovery in epidemiology: quantifying the direct effect of diabetes on severe liver fibrosis in patients with viral hepatitis",
+      "url": "https://www.semanticscholar.org/paper/0456c9e587ea97dc0a05fdb2d028912e370afa7d",
+      "first_listed": "2026-11-29"
+    },
+    "endocrinedisruptingchemicalsandvitamindinteracttoshapemetabolicsyndromerisk": {
+      "title": "Endocrine-Disrupting Chemicals and Vitamin D Interact to Shape Metabolic Syndrome Risk",
+      "url": "https://www.semanticscholar.org/paper/583527c29809f6204a4359222546cd900cdc4302",
+      "first_listed": "2026-11-29"
+    },
+    "doublyexponentialdecayoftheovarianreserveandagingmilestones": {
+      "title": "Doubly exponential decay of the ovarian reserve and aging milestones",
+      "url": "https://www.semanticscholar.org/paper/36b29e5e9122ab9800d117dcea471e494b405937",
+      "first_listed": "2026-11-29"
+    },
+    "maletype2diabetesmellitusandfreshassistedreproductivetechnologyoutcomesstratifiedbyspermconcentrationbasedsubgroupsaretrospectivecohortstudy": {
+      "title": "Male type 2 diabetes mellitus and fresh assisted reproductive technology outcomes stratified by sperm concentration-based subgroups: a retrospective cohort study",
+      "url": "https://www.semanticscholar.org/paper/1d095136ec54e4f704c2c27968ed827ace5bab14",
+      "first_listed": "2026-11-29"
+    },
+    "highorlowestradioloocyteratioaffectclinicaloutcomesafterexcludingohssinivfananalysisofover19000cycles": {
+      "title": "High or low estradiol/oocyte ratio affect clinical outcomes after excluding OHSS in IVF- an analysis of over 19,000 cycles",
+      "url": "https://www.semanticscholar.org/paper/5a27369cb3da96d5be6080bcb4975f875188f1dd",
+      "first_listed": "2026-11-29"
+    },
+    "rheumatologicautoimmunityinassistedreproductiondistinguishingactionablediseasefromincidentalserology": {
+      "title": "Rheumatologic autoimmunity in assisted reproduction: distinguishing actionable disease from incidental serology.",
+      "url": "https://www.semanticscholar.org/paper/cd55e15b3b2457c725a0b291e08e92432e0fba56",
+      "first_listed": "2026-11-29"
+    },
+    "estimatedeffectsofplantandanimalbasedproteinfoodstrategiesonmusclefunctionstrengthandleanmassafter6yearsatargettrialemulationinthecanadianlongitudinalstudyonaging": {
+      "title": "Estimated effects of plant- and animal-based protein food strategies on muscle function, strength and lean mass after 6 years: a target trial emulation in the Canadian Longitudinal Study on Aging",
+      "url": "https://www.semanticscholar.org/paper/315ac7dfcbafcc52975aada7e7d48cdde43b4068",
+      "first_listed": "2026-11-29"
+    },
+    "accountingforuncertaintyinthestandardizedmeandifference": {
+      "title": "Accounting for Uncertainty in the Standardized Mean Difference.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43070070/",
+      "first_listed": "2026-11-29"
     }
   }
 }
