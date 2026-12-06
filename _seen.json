@@ -3490,6 +3490,316 @@
       "title": "Accounting for Uncertainty in the Standardized Mean Difference.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43070070/",
       "first_listed": "2026-11-29"
+    },
+    "nuisancefunctiontuningandsamplesplittingforoptimallyestimatingadoublyrobustfunctional": {
+      "title": "NUISANCE FUNCTION TUNING AND SAMPLE SPLITTING FOR OPTIMALLY ESTIMATING A DOUBLY ROBUST FUNCTIONAL.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141887/",
+      "first_listed": "2026-12-06"
+    },
+    "oncollectiveinterpretationofhighlygranularcausalestimates": {
+      "title": "On Collective Interpretation of Highly-Granular Causal Estimates.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143230/",
+      "first_listed": "2026-12-06"
+    },
+    "keychallengestocausalinferenceinmicrobiomeresearchanexpertsynthesisprimeronidentifiabilityassumptionsandinterpretation": {
+      "title": "Key challenges to causal inference in microbiome research: an expert synthesis primer on identifiability assumptions and interpretation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113852/",
+      "first_listed": "2026-12-06"
+    },
+    "robusttreatmentestimationwithhighdimensionalcontrols": {
+      "title": "Robust treatment estimation with high-dimensional controls",
+      "url": "https://www.semanticscholar.org/paper/080837fd492b4f8194733cea920ba56a6ba355a6",
+      "first_listed": "2026-12-06"
+    },
+    "efficientlearningusingustatisticswithavalidinstrumentalvariable": {
+      "title": "Efficient learning using U-statistics with a valid instrumental variable",
+      "url": "https://www.semanticscholar.org/paper/c20e05c4449af625cb840651f6009aa5848a0061",
+      "first_listed": "2026-12-06"
+    },
+    "beyondriskpredictioncausalartificialintelligenceandpersonalisedtreatmentselectioninvascularsurgery": {
+      "title": "Beyond Risk Prediction: Causal Artificial Intelligence and Personalised Treatment Selection in Vascular Surgery",
+      "url": "https://www.semanticscholar.org/paper/50015982bd2afb2511ef1250ca455ae08de48324",
+      "first_listed": "2026-12-06"
+    },
+    "causalinferenceforlongtermeffectsfromseparatetreatmentandoutcomedata": {
+      "title": "Causal Inference for Long-Term Effects from Separate Treatment and Outcome Data",
+      "url": "https://www.semanticscholar.org/paper/5c984e8fac5e838d70b6d4b563abb0790844f8fe",
+      "first_listed": "2026-12-06"
+    },
+    "hiddenrisksforselectionbiasinobstetricprognosticmodelsduetomissingoutcomeinformation": {
+      "title": "Hidden Risks for Selection Bias in Obstetric Prognostic Models due to Missing Outcome Information.",
+      "url": "https://www.semanticscholar.org/paper/df04de78f73a905bd5ac4179799a6402767f8aa2",
+      "first_listed": "2026-12-06"
+    },
+    "methodologicalconsiderationstoantiemeticuseduringpregnancyandchildneurodevelopmentpopulationbasedbirthcohortstudy": {
+      "title": "Methodological considerations to “Antiemetic use during pregnancy and child neurodevelopment: population-based birth cohort study”",
+      "url": "https://www.semanticscholar.org/paper/416550d7a123acd6ce0d5eeaec755cd10e5d2fe3",
+      "first_listed": "2026-12-06"
+    },
+    "onestimandsinsequentialtargettrialemulation": {
+      "title": "On estimands in sequential target trial emulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122937/",
+      "first_listed": "2026-12-06"
+    },
+    "yindanjiedugranulesforcovid19potentialoptimalrespondersandsynergisticeffectswithantiviraltherapyathreestagepopulationindividualcombinationcausalinferencerealworldstudy": {
+      "title": "Yindan Jiedu Granules for COVID-19 Potential Optimal Responders and Synergistic Effects with Antiviral Therapy: A Three-Stage Population-Individual-Combination Causal Inference Real-World Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143211/",
+      "first_listed": "2026-12-06"
+    },
+    "pregnancymaternalandinfantoutcomesinwomenwithinflammatoryarthritiscontinuingversusstoppingtnfinhibitorsafterpregnancyascertainmentafrenchnationwideemulatedtargettrial": {
+      "title": "Pregnancy, maternal, and infant outcomes in women with inflammatory arthritis continuing versus stopping TNF inhibitors after pregnancy ascertainment: a French, nationwide, emulated target trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139058/",
+      "first_listed": "2026-12-06"
+    },
+    "prescriptionopioidcontinuationtaperingorbuprenorphineswitchingandpainintensityamongusveterans": {
+      "title": "Prescription Opioid Continuation, Tapering, or Buprenorphine Switching and Pain Intensity Among US Veterans.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137948/",
+      "first_listed": "2026-12-06"
+    },
+    "baselineprognosisandtreatmentbenefitfromfirstlineimmunotherapystrategiesinadvancedsolidtumorsamulticohorttargettrialemulation": {
+      "title": "Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134714/",
+      "first_listed": "2026-12-06"
+    },
+    "associationbetweenearlyinpatientlaxativeuseandpoststrokemortalityarealworldnationwidecohortstudyfromtaiwan": {
+      "title": "Association Between Early In-Patient Laxative Use and Poststroke Mortality: A Real-World Nationwide Cohort Study From Taiwan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131460/",
+      "first_listed": "2026-12-06"
+    },
+    "detecteddeliriumafterstartingaprotonpumpinhibitorversusfamotidineincriticallyilladultsamultidatabasetargettrialemulation": {
+      "title": "Detected delirium after starting a proton pump inhibitor versus famotidine in critically ill adults: a multi-database target trial emulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127653/",
+      "first_listed": "2026-12-06"
+    },
+    "unlockingthepotentialoflipidomicsforpredictivetreatmentstrategiesinpsoriaticarthritis": {
+      "title": "Unlocking the potential of lipidomics for predictive treatment strategies in psoriatic arthritis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118773/",
+      "first_listed": "2026-12-06"
+    },
+    "adjuvantchemotherapyandsurvivalinpatientswithresectedstageiapancreaticductaladenocarcinomaasurveillanceepidemiologyandendresultsbasedretrospectivecohortstudy": {
+      "title": "Adjuvant chemotherapy and survival in patients with resected stage IA pancreatic ductal adenocarcinoma: a Surveillance, Epidemiology, and End Results-based retrospective cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135896/",
+      "first_listed": "2026-12-06"
+    },
+    "thecausalinterpretationofaccelerationfactors": {
+      "title": "The Causal Interpretation of Acceleration Factors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121056/",
+      "first_listed": "2026-12-06"
+    },
+    "emulatingsteppedwedgeclusterrandomizedtrialstoevaluatehealthpoliciesandinterventions": {
+      "title": "Emulating Stepped-Wedge Cluster Randomized Trials to Evaluate Health Policies and Interventions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118215/",
+      "first_listed": "2026-12-06"
+    },
+    "pregnancyafterbreastcancerandriskofrecurrencearisksetmatchedcohortstudywithatimedependentanalysis": {
+      "title": "Pregnancy after breast cancer and risk of recurrence. A risk-set-matched cohort study with a time-dependent analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43033674/",
+      "first_listed": "2026-12-06"
+    },
+    "personalizedairqualitymonitoringduringpregnancyandfetalgrowthfindingsintheechocohort": {
+      "title": "Personalized air quality monitoring during pregnancy and fetal growth: findings in the ECHO cohort.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128260/",
+      "first_listed": "2026-12-06"
+    },
+    "nostrongbidirectionalgeneticcausaleffectbetweengestationaldiabetesmellitusandpreeclampsiaadualcohortmendelianrandomizationstudy": {
+      "title": "No Strong Bidirectional Genetic Causal Effect Between Gestational Diabetes Mellitus and Pre-Eclampsia: A Dual-Cohort Mendelian Randomization Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144394/",
+      "first_listed": "2026-12-06"
+    },
+    "beyondrelativerisktranslatinghypertensivepregnancyintoequitablecardiovasculardiseaseprevention": {
+      "title": "Beyond relative risk: Translating hypertensive pregnancy into equitable cardiovascular disease prevention.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123843/",
+      "first_listed": "2026-12-06"
+    },
+    "characteristicsassociatedwithcovid19vaccineuptakeduringpregnancyacrossvaccinerecommendationphasesinswedenanationwidecohortstudy": {
+      "title": "Characteristics associated with COVID-19 vaccine uptake during pregnancy across vaccine recommendation phases in Sweden: a nationwide cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125870/",
+      "first_listed": "2026-12-06"
+    },
+    "alterationsoffecalmicrobiomeandmetabolomeinpatientswithdiminishedovarianreserve": {
+      "title": "Alterations of fecal microbiome and metabolome in patients with diminished ovarian reserve.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42982605/",
+      "first_listed": "2026-12-06"
+    },
+    "ovarianreserveafterchemotherapyinpremenopausalwomenwithbreastcancerundergoingfertilitypreservationcounsellingwithandwithoutunilateralovariantissuecryopreservation": {
+      "title": "Ovarian reserve after chemotherapy in premenopausal women with breast cancer undergoing fertility preservation counselling with and without unilateral ovarian tissue cryopreservation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42853979/",
+      "first_listed": "2026-12-06"
+    },
+    "theimpactofambientairpollutiononoutcomesofsinglevitrifiedwarmedblastocysttransfer": {
+      "title": "The impact of ambient air pollution on outcomes of single vitrified-warmed blastocyst transfer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138979/",
+      "first_listed": "2026-12-06"
+    },
+    "bodymassindexclassificationandinvitrofertilizationoutcomesamongasianamericanpatients": {
+      "title": "Body mass index classification and in vitro fertilization outcomes among Asian American patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127141/",
+      "first_listed": "2026-12-06"
+    },
+    "associationsoffollicularfluidheavymetalsandtraceelementswithivfoutcomesinwomenwithdiminishedovarianreservepolycysticovarysyndromeandnormalovarianfunction": {
+      "title": "Associations of Follicular Fluid Heavy Metals and Trace Elements with IVF Outcomes in Women with Diminished Ovarian Reserve, Polycystic Ovary Syndrome, and Normal Ovarian Function.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111728/",
+      "first_listed": "2026-12-06"
+    },
+    "sequentialregressionsforcontinuoustimecausalinferencewithtreatmentassignedatvisitinterventions": {
+      "title": "Sequential Regressions for Continuous-Time Causal Inference with Treatment-Assigned-At-Visit Interventions",
+      "url": "https://www.semanticscholar.org/paper/0f1dd509690e864cdfc3d8485483927e57676052",
+      "first_listed": "2026-12-06"
+    },
+    "initialempiricanaerobiccoverageandclinicaloutcomesinsepsisatargettrialemulation": {
+      "title": "Initial empiric anaerobic coverage and clinical outcomes in sepsis: a target trial emulation",
+      "url": "https://www.semanticscholar.org/paper/a2f4e866513bf6820eff7ee8858f8c4de4bf46f8",
+      "first_listed": "2026-12-06"
+    },
+    "p1174mmrvaccinationinearlychildhoodandriskofautismspectrumdisorderatargettrialemulationintheepiccosmosrealworlddatabaseof26millionchildren": {
+      "title": "P-1174. MMR Vaccination in Early Childhood and Risk of Autism Spectrum Disorder: A Target Trial Emulation in the Epic Cosmos Real World Database of 2.6 Million Children",
+      "url": "https://www.semanticscholar.org/paper/0d0a91fdf2aebf4dc63c0e250dc69c505396b97a",
+      "first_listed": "2026-12-06"
+    },
+    "era26res211effectofchoosingdialysisversusconservativecareonsurvivalinolderadultswithadvancedckdanationwidetargettrialemulationstudy": {
+      "title": "ERA26-RES-211 Effect of choosing dialysis versus conservative care on survival in older adults with advanced CKD: a nationwide target trial emulation study",
+      "url": "https://www.semanticscholar.org/paper/e1521de2067a3bd0f51558982dc4288fb35dd990",
+      "first_listed": "2026-12-06"
+    },
+    "era26res907theeffectofhomeversusincenterdialysisonpatientreportedandclinicaloutcomesatargettrialemulationstudy": {
+      "title": "ERA26-RES-907 The effect of home versus in-center dialysis on patient-reported and clinical outcomes: a target trial emulation study",
+      "url": "https://www.semanticscholar.org/paper/da233c377d012e7c4bfd8a7cfb681e379fcfe8ce",
+      "first_listed": "2026-12-06"
+    },
+    "era26res509effectsofrestartingsglt2inhibitorsonmortalityandcardiorenaldiseasesinpatientswithtype2diabetesatargettrialemulation": {
+      "title": "ERA26-RES-509 Effects of restarting SGLT2 inhibitors on mortality and cardiorenal diseases in patients with type 2 diabetes: a target trial emulation",
+      "url": "https://www.semanticscholar.org/paper/9c96f0b20ef8c068065076c0bca5698ad110bf6b",
+      "first_listed": "2026-12-06"
+    },
+    "oa22365protonpumpinhibitoruseandriskofcarbapenemresistantenterobacteralescolonizationanationwidetargettrialemulationstudy": {
+      "title": "OA-2236.5. Proton Pump Inhibitor Use and Risk of Carbapenem-Resistant Enterobacterales Colonization: A Nationwide Target Trial Emulation Study",
+      "url": "https://www.semanticscholar.org/paper/a20bd669e6b87b3d0fe86bf46ce7b43979460d21",
+      "first_listed": "2026-12-06"
+    },
+    "p1186realworldeffectivenessofhumanpapillomavirusvaccinationintheunitedstatesatargettrialemulationusingepiccosmos": {
+      "title": "P-1186. Real-world effectiveness of human papillomavirus vaccination in the United States: a target trial emulation using Epic Cosmos",
+      "url": "https://www.semanticscholar.org/paper/89d2df08373ecb9bd5c7873dead867fc02b6ac2d",
+      "first_listed": "2026-12-06"
+    },
+    "fromconfoundedtoboundedcausalinferencesensitivitybasedandpartialidentificationstrategiesforeducationresearch": {
+      "title": "From Confounded to Bounded Causal Inference: Sensitivity-Based and Partial Identification Strategies for Education Research",
+      "url": "https://www.semanticscholar.org/paper/58a6e8b367215f5bb5c677c93db491ae3de2bfff",
+      "first_listed": "2026-12-06"
+    },
+    "semiparametriccausalmediationanalysiswithhighdimensionalmediatorsasparsesingleindexmodelapproach": {
+      "title": "Semiparametric causal mediation analysis with high-dimensional mediators: A sparse single-index model approach",
+      "url": "https://www.semanticscholar.org/paper/92d8851c60983be59e7212ea24a1cbdb04c6b163",
+      "first_listed": "2026-12-06"
+    },
+    "combiningconfidenceintervalsacrossdatasourcesforpartiallyidentifiedcausaleffects": {
+      "title": "Combining Confidence Intervals Across Data Sources for Partially Identified Causal Effects",
+      "url": "https://www.semanticscholar.org/paper/e2d3647b43383e0f7c5acd7cbd83a8863c1c7c2e",
+      "first_listed": "2026-12-06"
+    },
+    "era26res1407whydoyoungerkidneytransplantrecipientshaveworselongtermgraftsurvivalareportfromthecollaborativetransplantstudycts": {
+      "title": "ERA26-RES-1407 Why do younger kidney transplant recipients have worse long-term graft survival?—a report from the Collaborative Transplant Study (CTS)",
+      "url": "https://www.semanticscholar.org/paper/10ea9ecb06625c6fee481259932a54abd983f265",
+      "first_listed": "2026-12-06"
+    },
+    "howcausalperspectivescaninformneurosciencedataanalysis": {
+      "title": "How causal perspectives can inform neuroscience data analysis",
+      "url": "https://www.semanticscholar.org/paper/8fa2912696ecc6ef383dc7c4f09bedb00d610310",
+      "first_listed": "2026-12-06"
+    },
+    "era26res2680understandingandovercomingbiasesinlongitudinalresearchaguidetousingthegformulaforclinicians": {
+      "title": "ERA26-RES-2680 Understanding and overcoming biases in longitudinal research: a guide to using the G-formula for clinicians",
+      "url": "https://www.semanticscholar.org/paper/cf5696cc17c09179b1e65a3c82bbeb1471684f3d",
+      "first_listed": "2026-12-06"
+    },
+    "era26res1356quantificationofvascularaccessassociatedmortalityinhemodialysispatients": {
+      "title": "ERA26-RES-1356 Quantification of vascular access-associated mortality in hemodialysis patients",
+      "url": "https://www.semanticscholar.org/paper/f5076e1ec101bce316f6b0c64f0cd8ecb6403b3d",
+      "first_listed": "2026-12-06"
+    },
+    "era26res1659cardiacrehabilitationbenefitsfollowingcardiovascularhospitalizationindialysispatients": {
+      "title": "ERA26-RES-1659 Cardiac rehabilitation benefits following cardiovascular hospitalization in dialysis patients",
+      "url": "https://www.semanticscholar.org/paper/08e7a1ba0f2ef7b942bffe2c69383752ab308c06",
+      "first_listed": "2026-12-06"
+    },
+    "developmentoflongitudinallinkedmaternalinfantcohortsusingtheepiccosmoselectronichealthrecorddataset": {
+      "title": "Development of Longitudinal, Linked Maternal-Infant Cohorts Using the Epic Cosmos Electronic Health Record Dataset.",
+      "url": "https://www.semanticscholar.org/paper/2b833ffab8b2b3e7168c63b4bce57111c1de27ea",
+      "first_listed": "2026-12-06"
+    },
+    "ashortnoteonvarianceestimationfortheinverseprobabilityoftreatmentweightedkaplanmeierestimator": {
+      "title": "A Short Note on Variance Estimation for the Inverse Probability of Treatment Weighted Kaplan-Meier Estimator.",
+      "url": "https://www.semanticscholar.org/paper/352c0e7bdad55a916c9b3bf3130b8320ef40d50e",
+      "first_listed": "2026-12-06"
+    },
+    "environmentalfactorsandreproductivehealthacasestudyofthearalsearegion": {
+      "title": "ENVIRONMENTAL FACTORS AND REPRODUCTIVE HEALTH (A CASE STUDY OF THE ARAL SEA REGION)",
+      "url": "https://www.semanticscholar.org/paper/89534c16d946547273d5ece4d5ac92cc5d42363f",
+      "first_listed": "2026-12-06"
+    },
+    "recalledprepregnancysleepqualityatherogeniclipidburdenandhypertensivedisordersofpregnancyanambidirectionalcohortstudywithcomponentlevelandadditiveinteractionanalyses": {
+      "title": "Recalled pre-pregnancy sleep quality, atherogenic lipid burden, and hypertensive disorders of pregnancy: an ambidirectional cohort study with component-level and additive-interaction analyses",
+      "url": "https://www.semanticscholar.org/paper/f291474171bc5920fe2e550915df09a0e33fd94b",
+      "first_listed": "2026-12-06"
+    },
+    "maternalfactorsduringpregnancyaffectingoffspringneurodevelopmentaloutcomesanarrativereview": {
+      "title": "Maternal Factors during Pregnancy Affecting Offspring Neurodevelop- mental Outcomes: A Narrative Review",
+      "url": "https://www.semanticscholar.org/paper/ac17ee66ecee934eb5dde9c0a75b6e0a41974cd4",
+      "first_listed": "2026-12-06"
+    },
+    "oa24211perinataloutcomesaftermaternalrsvprefvaccinationduringpregnancy": {
+      "title": "OA-2421.1. Perinatal Outcomes after Maternal RSVpreF Vaccination during Pregnancy",
+      "url": "https://www.semanticscholar.org/paper/12043c5a645401aa16561d182bb66d641b821310",
+      "first_listed": "2026-12-06"
+    },
+    "antenatalcontinuousglucosemonitoringandperinataloutcomesinpregnantindividualswithtype2diabetes": {
+      "title": "Antenatal Continuous Glucose Monitoring and Perinatal Outcomes in Pregnant Individuals With Type 2 Diabetes.",
+      "url": "https://www.semanticscholar.org/paper/431d5d302eda061dbc67aa7c74cd0e8eed6a2185",
+      "first_listed": "2026-12-06"
+    },
+    "perinataloutcomesafterovulationinductionandassistedreproductivetechniquesinwomenwithwhotypeiianovulation": {
+      "title": "Perinatal outcomes after ovulation induction and assisted reproductive techniques in women with WHO type II anovulation.",
+      "url": "https://www.semanticscholar.org/paper/f14a5257bb1b60d7d8c689784e9f55fe34de10f8",
+      "first_listed": "2026-12-06"
+    },
+    "melatonininpregnancyasystematicreviewofprenatalmelatoninsleephealthandevidenceonpregnancyandinfantoutcomes": {
+      "title": "Melatonin in Pregnancy: A Systematic Review of Prenatal Melatonin, Sleep Health, and Evidence on Pregnancy and Infant Outcomes",
+      "url": "https://www.semanticscholar.org/paper/40dba134aa2b90b266d7d974520b2e84d844531d",
+      "first_listed": "2026-12-06"
+    },
+    "beyondvenousrepairtowardacoexistingconditionsframeworkforshareddecisionmakinginvaricoceleassociatedmaleinfertility": {
+      "title": "Beyond venous repair: toward a coexisting-conditions framework for shared decision-making in varicocele-associated male infertility",
+      "url": "https://www.semanticscholar.org/paper/498073c0c98c0083ceecb6835bad84f7e86ae5f7",
+      "first_listed": "2026-12-06"
+    },
+    "era26res1743theroleofinflammationininfertilityinwomenwithchronickidneydiseaseanobservationalproteomicsandinferentialgeneticepidemiologystudy": {
+      "title": "ERA26-RES-1743 The role of inflammation in infertility in women with chronic kidney disease: an observational proteomics and inferential genetic epidemiology study",
+      "url": "https://www.semanticscholar.org/paper/ccdbeb3094c1d570273193f4a7d4c0d6d1126196",
+      "first_listed": "2026-12-06"
+    },
+    "evaluationofday4embryotransferinfreshcyclesacomparativemetaanalysiswithday5transfers": {
+      "title": "Evaluation of day 4 embryo transfer in fresh cycles: a comparative meta-analysis with day 5 transfers",
+      "url": "https://www.semanticscholar.org/paper/e8193bc514e3bd09e66d09647d7100e03ef3d224",
+      "first_listed": "2026-12-06"
+    },
+    "chineseherbalmedicinepretreatmentforimprovingpregnancyoutcomesinwomenwithdiminishedovarianreserveundergoinginvitrofertilizationasystematicreviewandmetaanalysisofrandomizedcontrolledtrials": {
+      "title": "Chinese Herbal Medicine Pretreatment for Improving Pregnancy Outcomes in Women with Diminished Ovarian Reserve Undergoing In Vitro Fertilization: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "url": "https://www.semanticscholar.org/paper/24aaed946dca88055b94167debb7b91cb361da18",
+      "first_listed": "2026-12-06"
+    },
+    "associationoftriglycerideglucosebodymassindexwithovarianresponseandassistedreproductivetechnologyoutcomesinwomenwithoutpolycysticovarysyndrome": {
+      "title": "Association of triglyceride-glucose body mass index with ovarian response and assisted reproductive technology outcomes in women without polycystic ovary syndrome",
+      "url": "https://www.semanticscholar.org/paper/94512914102f3b0c18bb9a4e5099ec40f26d029d",
+      "first_listed": "2026-12-06"
+    },
+    "perceivedstressandoutcomesinassistedreproductivetechnologiesartevidencefromhumanandanimalstudies": {
+      "title": "Perceived Stress and Outcomes in Assisted Reproductive Technologies (ART): Evidence from Human and Animal Studies",
+      "url": "https://www.semanticscholar.org/paper/49d1bb87c0f024380f7c57c6f9f02de6c4de3b8e",
+      "first_listed": "2026-12-06"
+    },
+    "calciumsignalingatfertilizationandoffspringhealthoutcomesconsiderationsforclinicalassistedreproductivetechnologies": {
+      "title": "Calcium signaling at fertilization and offspring health outcomes: considerations for clinical assisted reproductive technologies.",
+      "url": "https://www.semanticscholar.org/paper/5f67e5f7222996a56991b96681a9380d8a3b8299",
+      "first_listed": "2026-12-06"
     }
   }
 }
